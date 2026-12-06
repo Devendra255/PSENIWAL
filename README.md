@@ -41,7 +41,7 @@ The framework focuses on 7 vulnerable drought-prone districts in the semi-arid r
 ## 🏗️ Project Architecture
 
 ```
-el_nino_water_agri_losses/
+PSENIWAL/
 ├── data/
 │   ├── raw/
 │   │   ├── noaa_enso_oni_1980_2024.csv
