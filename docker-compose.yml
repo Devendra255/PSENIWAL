@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  el-nino-framework:
+    build: .
+    container_name: el_nino_water_agri_losses
+    ports:
+      - "8501:8501"
+    restart: unless-stopped

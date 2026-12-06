@@ -1,0 +1,83 @@
+{
+    "water_demand_metrics": {
+        "Linear Regression (Ridge)": {
+            "MAE": 4.694,
+            "RMSE": 6.653,
+            "R2": 0.981,
+            "Safe_MAPE_pct": 4.78,
+            "WAPE_pct": 3.97
+        },
+        "Random Forest": {
+            "MAE": 4.35,
+            "RMSE": 6.512,
+            "R2": 0.9818,
+            "Safe_MAPE_pct": 3.7,
+            "WAPE_pct": 3.68
+        },
+        "Gradient Boosting": {
+            "MAE": 3.454,
+            "RMSE": 5.021,
+            "R2": 0.9892,
+            "Safe_MAPE_pct": 2.95,
+            "WAPE_pct": 2.92
+        },
+        "XGBoost": {
+            "MAE": 3.869,
+            "RMSE": 5.672,
+            "R2": 0.9862,
+            "Safe_MAPE_pct": 3.23,
+            "WAPE_pct": 3.27
+        },
+        "Support Vector Regression (SVR)": {
+            "MAE": 3.245,
+            "RMSE": 4.661,
+            "R2": 0.9907,
+            "Safe_MAPE_pct": 2.78,
+            "WAPE_pct": 2.74
+        }
+    },
+    "water_demand_best": "Support Vector Regression (SVR)",
+    "agri_loss_metrics": {
+        "Linear Regression (Ridge)": {
+            "MAE": 6.336,
+            "RMSE": 10.968,
+            "R2": 0.5764,
+            "Safe_MAPE_pct": 131.35,
+            "WAPE_pct": 52.7
+        },
+        "Random Forest": {
+            "MAE": 2.685,
+            "RMSE": 3.893,
+            "R2": 0.9466,
+            "Safe_MAPE_pct": 83.48,
+            "WAPE_pct": 22.33
+        },
+        "Gradient Boosting": {
+            "MAE": 2.744,
+            "RMSE": 4.088,
+            "R2": 0.9411,
+            "Safe_MAPE_pct": 79.36,
+            "WAPE_pct": 22.83
+        },
+        "XGBoost": {
+            "MAE": 2.858,
+            "RMSE": 4.337,
+            "R2": 0.9338,
+            "Safe_MAPE_pct": 78.04,
+            "WAPE_pct": 23.77
+        },
+        "Support Vector Regression (SVR)": {
+            "MAE": 6.292,
+            "RMSE": 11.989,
+            "R2": 0.4939,
+            "Safe_MAPE_pct": 122.7,
+            "WAPE_pct": 52.34
+        }
+    },
+    "agri_loss_best": "Random Forest",
+    "test_sample_count": 336,
+    "test_years": [
+        2017,
+        2024
+    ]
+}

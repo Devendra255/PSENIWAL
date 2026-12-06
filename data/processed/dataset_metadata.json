@@ -1,0 +1,68 @@
+{
+    "project": "Super El Nino-Induced Water Demand and Agricultural Losses Framework",
+    "spatial_coverage": [
+        "Ahmednagar",
+        "Beed",
+        "Chhatrapati Sambhajinagar",
+        "Jalgaon",
+        "Jalna",
+        "Pune",
+        "Solapur"
+    ],
+    "crops": [
+        "Bajra",
+        "Cotton",
+        "Kharif Jowar",
+        "Maize",
+        "Pigeonpea",
+        "Soybean"
+    ],
+    "train_years": [
+        1982,
+        2016
+    ],
+    "test_years": [
+        2017,
+        2024
+    ],
+    "total_records": 1806,
+    "train_records": 1470,
+    "test_records": 336,
+    "target_variables": {
+        "target_irrigation_demand_mm": {
+            "description": "Estimated Net Irrigation Water Requirement (NIR) in mm per hectare.",
+            "methodology": "FAO-56 Penman-Monteith Crop Water Requirement (ETc) minus USDA SCS Effective Rainfall (Peff).",
+            "nature": "Agro-Meteorological Proxy Target Variable."
+        },
+        "target_yield_loss_pct": {
+            "description": "Historical crop yield reduction percentage relative to technological benchmark trend.",
+            "methodology": "max(0, (Benchmark_Yield - Actual_Yield) / Benchmark_Yield * 100), benchmark computed strictly on prior 5-year peak to prevent future leakage.",
+            "nature": "Agro-Economic Proxy Target Variable."
+        }
+    },
+    "feature_columns": [
+        "kharif_rainfall_mm",
+        "rainfall_anomaly_pct",
+        "normal_kharif_rainfall_mm",
+        "temp_max_c",
+        "temp_min_c",
+        "diurnal_temp_range_c",
+        "solar_radiation_mj_m2",
+        "relative_humidity_pct",
+        "wind_speed_m_s",
+        "max_dry_spell_days",
+        "vapor_pressure_deficit_kpa",
+        "aridity_index",
+        "drought_stress_index",
+        "oni_jjas",
+        "oni_peak",
+        "is_super_el_nino",
+        "enso_stress_intensity",
+        "kc_mid",
+        "crop_duration_days"
+    ],
+    "categorical_columns": [
+        "district",
+        "crop"
+    ]
+}

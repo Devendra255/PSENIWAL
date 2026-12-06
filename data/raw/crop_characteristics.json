@@ -1,0 +1,44 @@
+{
+    "Soybean": {
+        "kc_ini": 0.4,
+        "kc_mid": 1.15,
+        "kc_end": 0.5,
+        "duration_days": 105,
+        "base_yield_kg_ha": 1350
+    },
+    "Cotton": {
+        "kc_ini": 0.45,
+        "kc_mid": 1.2,
+        "kc_end": 0.65,
+        "duration_days": 160,
+        "base_yield_kg_ha": 420
+    },
+    "Bajra": {
+        "kc_ini": 0.35,
+        "kc_mid": 1.0,
+        "kc_end": 0.45,
+        "duration_days": 85,
+        "base_yield_kg_ha": 950
+    },
+    "Kharif Jowar": {
+        "kc_ini": 0.35,
+        "kc_mid": 1.05,
+        "kc_end": 0.55,
+        "duration_days": 110,
+        "base_yield_kg_ha": 1100
+    },
+    "Pigeonpea": {
+        "kc_ini": 0.4,
+        "kc_mid": 1.1,
+        "kc_end": 0.55,
+        "duration_days": 170,
+        "base_yield_kg_ha": 850
+    },
+    "Maize": {
+        "kc_ini": 0.4,
+        "kc_mid": 1.2,
+        "kc_end": 0.6,
+        "duration_days": 100,
+        "base_yield_kg_ha": 2600
+    }
+}

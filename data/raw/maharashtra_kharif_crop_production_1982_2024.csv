@@ -1,0 +1,1807 @@
+year,district,crop,area_hectares,production_tonnes,yield_kg_ha,enso_phase,is_super_el_nino
+1982,Ahmednagar,Soybean,156463.0,146308.6,935.1,Super El Niño,1
+1982,Ahmednagar,Cotton,134403.0,38761.8,288.4,Super El Niño,1
+1982,Ahmednagar,Bajra,89930.0,48319.4,537.3,Super El Niño,1
+1982,Ahmednagar,Kharif Jowar,103135.0,66099.2,640.9,Super El Niño,1
+1982,Ahmednagar,Pigeonpea,25835.0,13798.5,534.1,Super El Niño,1
+1982,Ahmednagar,Maize,62155.0,91106.8,1465.8,Super El Niño,1
+1982,Solapur,Soybean,136220.0,108621.8,797.4,Super El Niño,1
+1982,Solapur,Cotton,168308.0,49263.8,292.7,Super El Niño,1
+1982,Solapur,Bajra,111165.0,65020.4,584.9,Super El Niño,1
+1982,Solapur,Kharif Jowar,104410.0,71385.1,683.7,Super El Niño,1
+1982,Solapur,Pigeonpea,25970.0,13940.7,536.8,Super El Niño,1
+1982,Solapur,Maize,26218.0,36949.0,1409.3,Super El Niño,1
+1982,Pune,Soybean,212406.0,162214.5,763.7,Super El Niño,1
+1982,Pune,Cotton,93923.0,21715.0,231.2,Super El Niño,1
+1982,Pune,Bajra,99189.0,63748.8,642.7,Super El Niño,1
+1982,Pune,Kharif Jowar,101564.0,71795.6,706.9,Super El Niño,1
+1982,Pune,Pigeonpea,59724.0,30530.9,511.2,Super El Niño,1
+1982,Pune,Maize,29180.0,44058.9,1509.9,Super El Niño,1
+1982,Jalgaon,Soybean,166841.0,129134.9,774.0,Super El Niño,1
+1982,Jalgaon,Cotton,185997.0,35934.6,193.2,Super El Niño,1
+1982,Jalgaon,Bajra,76720.0,46799.2,610.0,Super El Niño,1
+1982,Jalgaon,Kharif Jowar,114462.0,81279.5,710.1,Super El Niño,1
+1982,Jalgaon,Pigeonpea,74842.0,33611.5,449.1,Super El Niño,1
+1982,Jalgaon,Maize,36200.0,61420.5,1696.7,Super El Niño,1
+1982,Chhatrapati Sambhajinagar,Soybean,140689.0,118530.5,842.5,Super El Niño,1
+1982,Chhatrapati Sambhajinagar,Cotton,130832.0,23589.0,180.3,Super El Niño,1
+1982,Chhatrapati Sambhajinagar,Bajra,47342.0,29546.1,624.1,Super El Niño,1
+1982,Chhatrapati Sambhajinagar,Kharif Jowar,111855.0,81229.1,726.2,Super El Niño,1
+1982,Chhatrapati Sambhajinagar,Pigeonpea,71396.0,35126.8,492.0,Super El Niño,1
+1982,Chhatrapati Sambhajinagar,Maize,28956.0,44108.7,1523.3,Super El Niño,1
+1982,Beed,Soybean,224328.0,166698.1,743.1,Super El Niño,1
+1982,Beed,Cotton,152842.0,39723.6,259.9,Super El Niño,1
+1982,Beed,Bajra,98813.0,54357.0,550.1,Super El Niño,1
+1982,Beed,Kharif Jowar,71960.0,51473.0,715.3,Super El Niño,1
+1982,Beed,Pigeonpea,69694.0,33690.1,483.4,Super El Niño,1
+1982,Beed,Maize,31456.0,58089.8,1846.7,Super El Niño,1
+1982,Jalna,Soybean,123588.0,84991.5,687.7,Super El Niño,1
+1982,Jalna,Cotton,124895.0,38854.8,311.1,Super El Niño,1
+1982,Jalna,Bajra,58164.0,29361.2,504.8,Super El Niño,1
+1982,Jalna,Kharif Jowar,91035.0,59928.3,658.3,Super El Niño,1
+1982,Jalna,Pigeonpea,43030.0,18541.6,430.9,Super El Niño,1
+1982,Jalna,Maize,28930.0,48090.3,1662.3,Super El Niño,1
+1983,Ahmednagar,Soybean,184048.0,245133.5,1331.9,Neutral,0
+1983,Ahmednagar,Cotton,90723.0,37051.3,408.4,Neutral,0
+1983,Ahmednagar,Bajra,53489.0,47043.6,879.5,Neutral,0
+1983,Ahmednagar,Kharif Jowar,76195.0,84805.0,1113.0,Neutral,0
+1983,Ahmednagar,Pigeonpea,36801.0,30294.6,823.2,Neutral,0
+1983,Ahmednagar,Maize,71370.0,176162.6,2468.3,Neutral,0
+1983,Solapur,Soybean,182150.0,229764.0,1261.4,Neutral,0
+1983,Solapur,Cotton,201072.0,75442.2,375.2,Neutral,0
+1983,Solapur,Bajra,48324.0,44342.1,917.6,Neutral,0
+1983,Solapur,Kharif Jowar,75579.0,80741.0,1068.3,Neutral,0
+1983,Solapur,Pigeonpea,55440.0,45909.9,828.1,Neutral,0
+1983,Solapur,Maize,38111.0,95178.4,2497.4,Neutral,0
+1983,Pune,Soybean,155520.0,196655.0,1264.5,Neutral,0
+1983,Pune,Cotton,205402.0,70432.3,342.9,Neutral,0
+1983,Pune,Bajra,107169.0,101832.0,950.2,Neutral,0
+1983,Pune,Kharif Jowar,66848.0,70350.8,1052.4,Neutral,0
+1983,Pune,Pigeonpea,26937.0,20779.2,771.4,Neutral,0
+1983,Pune,Maize,68416.0,170725.3,2495.4,Neutral,0
+1983,Jalgaon,Soybean,202515.0,248627.7,1227.7,Neutral,0
+1983,Jalgaon,Cotton,180063.0,65164.8,361.9,Neutral,0
+1983,Jalgaon,Bajra,102220.0,91047.4,890.7,Neutral,0
+1983,Jalgaon,Kharif Jowar,90783.0,97818.7,1077.5,Neutral,0
+1983,Jalgaon,Pigeonpea,54678.0,46383.3,848.3,Neutral,0
+1983,Jalgaon,Maize,39205.0,98910.3,2522.9,Neutral,0
+1983,Chhatrapati Sambhajinagar,Soybean,147515.0,196917.8,1334.9,Neutral,0
+1983,Chhatrapati Sambhajinagar,Cotton,174919.0,70684.8,404.1,Neutral,0
+1983,Chhatrapati Sambhajinagar,Bajra,85845.0,82368.3,959.5,Neutral,0
+1983,Chhatrapati Sambhajinagar,Kharif Jowar,88535.0,90509.3,1022.3,Neutral,0
+1983,Chhatrapati Sambhajinagar,Pigeonpea,47008.0,37550.0,798.8,Neutral,0
+1983,Chhatrapati Sambhajinagar,Maize,75573.0,184398.1,2440.0,Neutral,0
+1983,Beed,Soybean,207530.0,259620.0,1251.0,Neutral,0
+1983,Beed,Cotton,143112.0,56786.8,396.8,Neutral,0
+1983,Beed,Bajra,75243.0,71217.5,946.5,Neutral,0
+1983,Beed,Kharif Jowar,84094.0,88004.4,1046.5,Neutral,0
+1983,Beed,Pigeonpea,62745.0,50321.5,802.0,Neutral,0
+1983,Beed,Maize,44117.0,114254.2,2589.8,Neutral,0
+1983,Jalna,Soybean,192983.0,255355.1,1323.2,Neutral,0
+1983,Jalna,Cotton,94759.0,38756.4,409.0,Neutral,0
+1983,Jalna,Bajra,126323.0,116798.2,924.6,Neutral,0
+1983,Jalna,Kharif Jowar,92459.0,97045.0,1049.6,Neutral,0
+1983,Jalna,Pigeonpea,25835.0,21549.0,834.1,Neutral,0
+1983,Jalna,Maize,70246.0,171449.4,2440.7,Neutral,0
+1984,Ahmednagar,Soybean,176089.0,256279.9,1455.4,La Niña,0
+1984,Ahmednagar,Cotton,129832.0,51621.2,397.6,La Niña,0
+1984,Ahmednagar,Bajra,49507.0,48120.8,972.0,La Niña,0
+1984,Ahmednagar,Kharif Jowar,75165.0,78570.0,1045.3,La Niña,0
+1984,Ahmednagar,Pigeonpea,67197.0,58488.3,870.4,La Niña,0
+1984,Ahmednagar,Maize,64067.0,170469.5,2660.8,La Niña,0
+1984,Solapur,Soybean,141570.0,195763.0,1382.8,La Niña,0
+1984,Solapur,Cotton,200443.0,84967.8,423.9,La Niña,0
+1984,Solapur,Bajra,76179.0,72034.9,945.6,La Niña,0
+1984,Solapur,Kharif Jowar,110618.0,129212.9,1168.1,La Niña,0
+1984,Solapur,Pigeonpea,56342.0,48476.7,860.4,La Niña,0
+1984,Solapur,Maize,75899.0,203978.6,2687.5,La Niña,0
+1984,Pune,Soybean,209296.0,296195.7,1415.2,La Niña,0
+1984,Pune,Cotton,197173.0,91606.6,464.6,La Niña,0
+1984,Pune,Bajra,79576.0,75915.5,954.0,La Niña,0
+1984,Pune,Kharif Jowar,126728.0,143177.3,1129.8,La Niña,0
+1984,Pune,Pigeonpea,72298.0,62790.8,868.5,La Niña,0
+1984,Pune,Maize,51482.0,137616.5,2673.1,La Niña,0
+1984,Jalgaon,Soybean,98397.0,134518.5,1367.1,La Niña,0
+1984,Jalgaon,Cotton,220317.0,87069.3,395.2,La Niña,0
+1984,Jalgaon,Bajra,50198.0,49911.9,994.3,La Niña,0
+1984,Jalgaon,Kharif Jowar,48411.0,54520.5,1126.2,La Niña,0
+1984,Jalgaon,Pigeonpea,49577.0,44470.6,897.0,La Niña,0
+1984,Jalgaon,Maize,70055.0,181659.6,2593.1,La Niña,0
+1984,Chhatrapati Sambhajinagar,Soybean,93090.0,130810.1,1405.2,La Niña,0
+1984,Chhatrapati Sambhajinagar,Cotton,164808.0,74328.4,451.0,La Niña,0
+1984,Chhatrapati Sambhajinagar,Bajra,74224.0,72435.2,975.9,La Niña,0
+1984,Chhatrapati Sambhajinagar,Kharif Jowar,71343.0,79711.5,1117.3,La Niña,0
+1984,Chhatrapati Sambhajinagar,Pigeonpea,50134.0,42754.3,852.8,La Niña,0
+1984,Chhatrapati Sambhajinagar,Maize,37825.0,102017.8,2697.1,La Niña,0
+1984,Beed,Soybean,197541.0,273219.0,1383.1,La Niña,0
+1984,Beed,Cotton,150532.0,58602.1,389.3,La Niña,0
+1984,Beed,Bajra,100686.0,94242.1,936.0,La Niña,0
+1984,Beed,Kharif Jowar,57799.0,63197.4,1093.4,La Niña,0
+1984,Beed,Pigeonpea,60344.0,52082.9,863.1,La Niña,0
+1984,Beed,Maize,27160.0,71498.7,2632.5,La Niña,0
+1984,Jalna,Soybean,80628.0,113596.8,1408.9,La Niña,0
+1984,Jalna,Cotton,187822.0,83580.8,445.0,La Niña,0
+1984,Jalna,Bajra,96487.0,92482.8,958.5,La Niña,0
+1984,Jalna,Kharif Jowar,69189.0,71963.5,1040.1,La Niña,0
+1984,Jalna,Pigeonpea,52363.0,44215.3,844.4,La Niña,0
+1984,Jalna,Maize,58016.0,156567.8,2698.7,La Niña,0
+1985,Ahmednagar,Soybean,132162.0,180031.1,1362.2,La Niña,0
+1985,Ahmednagar,Cotton,92501.0,37536.9,405.8,La Niña,0
+1985,Ahmednagar,Bajra,128003.0,130153.5,1016.8,La Niña,0
+1985,Ahmednagar,Kharif Jowar,62871.0,71553.5,1138.1,La Niña,0
+1985,Ahmednagar,Pigeonpea,66240.0,55310.4,835.0,La Niña,0
+1985,Ahmednagar,Maize,59304.0,164871.1,2780.1,La Niña,0
+1985,Solapur,Soybean,199169.0,281585.1,1413.8,La Niña,0
+1985,Solapur,Cotton,209458.0,91114.2,435.0,La Niña,0
+1985,Solapur,Bajra,82480.0,83873.9,1016.9,La Niña,0
+1985,Solapur,Kharif Jowar,129299.0,148745.6,1150.4,La Niña,0
+1985,Solapur,Pigeonpea,57111.0,49966.4,874.9,La Niña,0
+1985,Solapur,Maize,66579.0,177386.4,2664.3,La Niña,0
+1985,Pune,Soybean,111168.0,151733.2,1364.9,La Niña,0
+1985,Pune,Cotton,227950.0,86210.7,378.2,La Niña,0
+1985,Pune,Bajra,80955.0,82436.5,1018.3,La Niña,0
+1985,Pune,Kharif Jowar,107241.0,120678.3,1125.3,La Niña,0
+1985,Pune,Pigeonpea,48143.0,39578.4,822.1,La Niña,0
+1985,Pune,Maize,56884.0,151027.0,2655.0,La Niña,0
+1985,Jalgaon,Soybean,204364.0,274133.9,1341.4,La Niña,0
+1985,Jalgaon,Cotton,193814.0,92429.9,476.9,La Niña,0
+1985,Jalgaon,Bajra,77193.0,76722.1,993.9,La Niña,0
+1985,Jalgaon,Kharif Jowar,110978.0,123829.3,1115.8,La Niña,0
+1985,Jalgaon,Pigeonpea,51217.0,43252.8,844.5,La Niña,0
+1985,Jalgaon,Maize,62876.0,173682.4,2762.3,La Niña,0
+1985,Chhatrapati Sambhajinagar,Soybean,126026.0,170576.2,1353.5,La Niña,0
+1985,Chhatrapati Sambhajinagar,Cotton,136157.0,63258.5,464.6,La Niña,0
+1985,Chhatrapati Sambhajinagar,Bajra,51017.0,52312.8,1025.4,La Niña,0
+1985,Chhatrapati Sambhajinagar,Kharif Jowar,82481.0,88716.6,1075.6,La Niña,0
+1985,Chhatrapati Sambhajinagar,Pigeonpea,64868.0,62694.9,966.5,La Niña,0
+1985,Chhatrapati Sambhajinagar,Maize,31378.0,84695.5,2699.2,La Niña,0
+1985,Beed,Soybean,122747.0,170507.9,1389.1,La Niña,0
+1985,Beed,Cotton,160526.0,67742.0,422.0,La Niña,0
+1985,Beed,Bajra,58840.0,56415.8,958.8,La Niña,0
+1985,Beed,Kharif Jowar,100814.0,122408.4,1214.2,La Niña,0
+1985,Beed,Pigeonpea,60432.0,55228.8,913.9,La Niña,0
+1985,Beed,Maize,71748.0,196941.1,2744.9,La Niña,0
+1985,Jalna,Soybean,116482.0,160663.6,1379.3,La Niña,0
+1985,Jalna,Cotton,163058.0,62679.5,384.4,La Niña,0
+1985,Jalna,Bajra,83317.0,78751.2,945.2,La Niña,0
+1985,Jalna,Kharif Jowar,130991.0,154045.4,1176.0,La Niña,0
+1985,Jalna,Pigeonpea,51867.0,44330.7,854.7,La Niña,0
+1985,Jalna,Maize,79351.0,214620.6,2704.7,La Niña,0
+1986,Ahmednagar,Soybean,135873.0,173740.8,1278.7,Moderate El Niño,0
+1986,Ahmednagar,Cotton,115498.0,43184.7,373.9,Moderate El Niño,0
+1986,Ahmednagar,Bajra,96181.0,95892.5,997.0,Moderate El Niño,0
+1986,Ahmednagar,Kharif Jowar,86602.0,88723.7,1024.5,Moderate El Niño,0
+1986,Ahmednagar,Pigeonpea,58685.0,49817.7,848.9,Moderate El Niño,0
+1986,Ahmednagar,Maize,55062.0,130513.5,2370.3,Moderate El Niño,0
+1986,Solapur,Soybean,188207.0,221124.4,1174.9,Moderate El Niño,0
+1986,Solapur,Cotton,149838.0,66423.2,443.3,Moderate El Niño,0
+1986,Solapur,Bajra,129381.0,119716.2,925.3,Moderate El Niño,0
+1986,Solapur,Kharif Jowar,118929.0,125648.5,1056.5,Moderate El Niño,0
+1986,Solapur,Pigeonpea,45543.0,37026.5,813.0,Moderate El Niño,0
+1986,Solapur,Maize,70730.0,173783.6,2457.0,Moderate El Niño,0
+1986,Pune,Soybean,159165.0,204129.1,1282.5,Moderate El Niño,0
+1986,Pune,Cotton,109988.0,41916.4,381.1,Moderate El Niño,0
+1986,Pune,Bajra,102235.0,98196.7,960.5,Moderate El Niño,0
+1986,Pune,Kharif Jowar,58177.0,59840.9,1028.6,Moderate El Niño,0
+1986,Pune,Pigeonpea,71882.0,59000.7,820.8,Moderate El Niño,0
+1986,Pune,Maize,31771.0,78706.3,2477.3,Moderate El Niño,0
+1986,Jalgaon,Soybean,146927.0,189726.8,1291.3,Moderate El Niño,0
+1986,Jalgaon,Cotton,233666.0,80194.2,343.2,Moderate El Niño,0
+1986,Jalgaon,Bajra,123534.0,123324.0,998.3,Moderate El Niño,0
+1986,Jalgaon,Kharif Jowar,133901.0,146862.6,1096.8,Moderate El Niño,0
+1986,Jalgaon,Pigeonpea,66726.0,53807.8,806.4,Moderate El Niño,0
+1986,Jalgaon,Maize,63567.0,157334.7,2475.1,Moderate El Niño,0
+1986,Chhatrapati Sambhajinagar,Soybean,187144.0,232563.8,1242.7,Moderate El Niño,0
+1986,Chhatrapati Sambhajinagar,Cotton,172012.0,55800.7,324.4,Moderate El Niño,0
+1986,Chhatrapati Sambhajinagar,Bajra,50436.0,46143.9,914.9,Moderate El Niño,0
+1986,Chhatrapati Sambhajinagar,Kharif Jowar,101834.0,106752.6,1048.3,Moderate El Niño,0
+1986,Chhatrapati Sambhajinagar,Pigeonpea,64853.0,51467.3,793.6,Moderate El Niño,0
+1986,Chhatrapati Sambhajinagar,Maize,48396.0,118018.5,2438.6,Moderate El Niño,0
+1986,Beed,Soybean,187567.0,232920.7,1241.8,Moderate El Niño,0
+1986,Beed,Cotton,141055.0,53431.6,378.8,Moderate El Niño,0
+1986,Beed,Bajra,51749.0,45523.6,879.7,Moderate El Niño,0
+1986,Beed,Kharif Jowar,61117.0,61159.8,1000.7,Moderate El Niño,0
+1986,Beed,Pigeonpea,67662.0,59535.8,879.9,Moderate El Niño,0
+1986,Beed,Maize,75618.0,179169.3,2369.4,Moderate El Niño,0
+1986,Jalna,Soybean,104755.0,134819.7,1287.0,Moderate El Niño,0
+1986,Jalna,Cotton,85278.0,34921.3,409.5,Moderate El Niño,0
+1986,Jalna,Bajra,118140.0,115824.5,980.4,Moderate El Niño,0
+1986,Jalna,Kharif Jowar,131284.0,136601.0,1040.5,Moderate El Niño,0
+1986,Jalna,Pigeonpea,30772.0,24100.6,783.2,Moderate El Niño,0
+1986,Jalna,Maize,34358.0,80057.6,2330.1,Moderate El Niño,0
+1987,Ahmednagar,Soybean,106381.0,73902.9,694.7,Strong El Niño,0
+1987,Ahmednagar,Cotton,82692.0,28570.1,345.5,Strong El Niño,0
+1987,Ahmednagar,Bajra,95549.0,60396.5,632.1,Strong El Niño,0
+1987,Ahmednagar,Kharif Jowar,62299.0,45403.5,728.8,Strong El Niño,0
+1987,Ahmednagar,Pigeonpea,47627.0,29490.6,619.2,Strong El Niño,0
+1987,Ahmednagar,Maize,44783.0,82060.4,1832.4,Strong El Niño,0
+1987,Solapur,Soybean,205878.0,177466.8,862.0,Strong El Niño,0
+1987,Solapur,Cotton,86373.0,15979.0,185.0,Strong El Niño,0
+1987,Solapur,Bajra,115149.0,76067.4,660.6,Strong El Niño,0
+1987,Solapur,Kharif Jowar,118435.0,95529.7,806.6,Strong El Niño,0
+1987,Solapur,Pigeonpea,43352.0,22876.9,527.7,Strong El Niño,0
+1987,Solapur,Maize,67825.0,122390.2,1804.5,Strong El Niño,0
+1987,Pune,Soybean,201281.0,174148.3,865.2,Strong El Niño,0
+1987,Pune,Cotton,138743.0,32188.4,232.0,Strong El Niño,0
+1987,Pune,Bajra,111689.0,64489.2,577.4,Strong El Niño,0
+1987,Pune,Kharif Jowar,63713.0,44197.7,693.7,Strong El Niño,0
+1987,Pune,Pigeonpea,44086.0,25151.1,570.5,Strong El Niño,0
+1987,Pune,Maize,34451.0,51070.2,1482.4,Strong El Niño,0
+1987,Jalgaon,Soybean,206186.0,153588.0,744.9,Strong El Niño,0
+1987,Jalgaon,Cotton,155791.0,37794.9,242.6,Strong El Niño,0
+1987,Jalgaon,Bajra,119836.0,85562.9,714.0,Strong El Niño,0
+1987,Jalgaon,Kharif Jowar,132354.0,83356.5,629.8,Strong El Niño,0
+1987,Jalgaon,Pigeonpea,61720.0,34964.4,566.5,Strong El Niño,0
+1987,Jalgaon,Maize,65160.0,91080.6,1397.8,Strong El Niño,0
+1987,Chhatrapati Sambhajinagar,Soybean,208443.0,183429.8,880.0,Strong El Niño,0
+1987,Chhatrapati Sambhajinagar,Cotton,149148.0,40985.9,274.8,Strong El Niño,0
+1987,Chhatrapati Sambhajinagar,Bajra,86260.0,55387.5,642.1,Strong El Niño,0
+1987,Chhatrapati Sambhajinagar,Kharif Jowar,118048.0,67901.2,575.2,Strong El Niño,0
+1987,Chhatrapati Sambhajinagar,Pigeonpea,31830.0,15109.7,474.7,Strong El Niño,0
+1987,Chhatrapati Sambhajinagar,Maize,54907.0,88724.2,1615.9,Strong El Niño,0
+1987,Beed,Soybean,164980.0,129080.4,782.4,Strong El Niño,0
+1987,Beed,Cotton,130849.0,36624.6,279.9,Strong El Niño,0
+1987,Beed,Bajra,90343.0,65670.3,726.9,Strong El Niño,0
+1987,Beed,Kharif Jowar,62871.0,39929.4,635.1,Strong El Niño,0
+1987,Beed,Pigeonpea,41343.0,22933.0,554.7,Strong El Niño,0
+1987,Beed,Maize,64353.0,101922.3,1583.8,Strong El Niño,0
+1987,Jalna,Soybean,93770.0,69211.6,738.1,Strong El Niño,0
+1987,Jalna,Cotton,91767.0,23207.9,252.9,Strong El Niño,0
+1987,Jalna,Bajra,97921.0,70131.0,716.2,Strong El Niño,0
+1987,Jalna,Kharif Jowar,78853.0,57688.9,731.6,Strong El Niño,0
+1987,Jalna,Pigeonpea,73059.0,37413.5,512.1,Strong El Niño,0
+1987,Jalna,Maize,37825.0,62623.1,1655.6,Strong El Niño,0
+1988,Ahmednagar,Soybean,158035.0,229119.1,1449.8,La Niña,0
+1988,Ahmednagar,Cotton,188102.0,88088.2,468.3,La Niña,0
+1988,Ahmednagar,Bajra,106828.0,108302.2,1013.8,La Niña,0
+1988,Ahmednagar,Kharif Jowar,98608.0,111890.5,1134.7,La Niña,0
+1988,Ahmednagar,Pigeonpea,67144.0,62497.6,930.8,La Niña,0
+1988,Ahmednagar,Maize,29097.0,82519.1,2836.0,La Niña,0
+1988,Solapur,Soybean,107987.0,163405.9,1513.2,La Niña,0
+1988,Solapur,Cotton,188025.0,79365.4,422.1,La Niña,0
+1988,Solapur,Bajra,60467.0,61688.4,1020.2,La Niña,0
+1988,Solapur,Kharif Jowar,97222.0,116627.5,1199.6,La Niña,0
+1988,Solapur,Pigeonpea,29628.0,28309.6,955.5,La Niña,0
+1988,Solapur,Maize,58398.0,160758.0,2752.8,La Niña,0
+1988,Pune,Soybean,147517.0,213412.8,1446.7,La Niña,0
+1988,Pune,Cotton,152105.0,67732.4,445.3,La Niña,0
+1988,Pune,Bajra,97773.0,108019.6,1104.8,La Niña,0
+1988,Pune,Kharif Jowar,83289.0,102045.7,1225.2,La Niña,0
+1988,Pune,Pigeonpea,50009.0,47153.5,942.9,La Niña,0
+1988,Pune,Maize,76610.0,211765.4,2764.2,La Niña,0
+1988,Jalgaon,Soybean,101484.0,148745.1,1465.7,La Niña,0
+1988,Jalgaon,Cotton,181040.0,79585.2,439.6,La Niña,0
+1988,Jalgaon,Bajra,97990.0,103212.9,1053.3,La Niña,0
+1988,Jalgaon,Kharif Jowar,88248.0,107309.6,1216.0,La Niña,0
+1988,Jalgaon,Pigeonpea,38643.0,34442.5,891.3,La Niña,0
+1988,Jalgaon,Maize,60101.0,169653.1,2822.8,La Niña,0
+1988,Chhatrapati Sambhajinagar,Soybean,139324.0,197951.5,1420.8,La Niña,0
+1988,Chhatrapati Sambhajinagar,Cotton,99554.0,45765.0,459.7,La Niña,0
+1988,Chhatrapati Sambhajinagar,Bajra,51469.0,51453.6,999.7,La Niña,0
+1988,Chhatrapati Sambhajinagar,Kharif Jowar,76016.0,88741.1,1167.4,La Niña,0
+1988,Chhatrapati Sambhajinagar,Pigeonpea,41760.0,38536.1,922.8,La Niña,0
+1988,Chhatrapati Sambhajinagar,Maize,28551.0,78246.9,2740.6,La Niña,0
+1988,Beed,Soybean,212563.0,310257.0,1459.6,La Niña,0
+1988,Beed,Cotton,164713.0,69080.6,419.4,La Niña,0
+1988,Beed,Bajra,63040.0,63481.3,1007.0,La Niña,0
+1988,Beed,Kharif Jowar,65405.0,76118.3,1163.8,La Niña,0
+1988,Beed,Pigeonpea,40170.0,33963.7,845.5,La Niña,0
+1988,Beed,Maize,32472.0,89190.8,2746.7,La Niña,0
+1988,Jalna,Soybean,102191.0,144927.3,1418.2,La Niña,0
+1988,Jalna,Cotton,165454.0,69871.2,422.3,La Niña,0
+1988,Jalna,Bajra,81677.0,81015.4,991.9,La Niña,0
+1988,Jalna,Kharif Jowar,108064.0,123549.6,1143.3,La Niña,0
+1988,Jalna,Pigeonpea,63839.0,56497.5,885.0,La Niña,0
+1988,Jalna,Maize,31043.0,88078.3,2837.3,La Niña,0
+1989,Ahmednagar,Soybean,127312.0,190547.9,1496.7,Neutral,0
+1989,Ahmednagar,Cotton,91569.0,39887.5,435.6,Neutral,0
+1989,Ahmednagar,Bajra,115934.0,120814.8,1042.1,Neutral,0
+1989,Ahmednagar,Kharif Jowar,120161.0,147677.9,1229.0,Neutral,0
+1989,Ahmednagar,Pigeonpea,57549.0,52847.2,918.3,Neutral,0
+1989,Ahmednagar,Maize,35602.0,99678.5,2799.8,Neutral,0
+1989,Solapur,Soybean,126047.0,180877.4,1435.0,Neutral,0
+1989,Solapur,Cotton,203735.0,103151.0,506.3,Neutral,0
+1989,Solapur,Bajra,54076.0,56617.6,1047.0,Neutral,0
+1989,Solapur,Kharif Jowar,104262.0,121903.1,1169.2,Neutral,0
+1989,Solapur,Pigeonpea,42990.0,37981.7,883.5,Neutral,0
+1989,Solapur,Maize,71619.0,196630.0,2745.5,Neutral,0
+1989,Pune,Soybean,173032.0,259582.6,1500.2,Neutral,0
+1989,Pune,Cotton,132508.0,51055.3,385.3,Neutral,0
+1989,Pune,Bajra,52082.0,54128.8,1039.3,Neutral,0
+1989,Pune,Kharif Jowar,107904.0,127769.1,1184.1,Neutral,0
+1989,Pune,Pigeonpea,27184.0,24914.1,916.5,Neutral,0
+1989,Pune,Maize,29512.0,84014.8,2846.8,Neutral,0
+1989,Jalgaon,Soybean,154887.0,226398.3,1461.7,Neutral,0
+1989,Jalgaon,Cotton,178837.0,83677.8,467.9,Neutral,0
+1989,Jalgaon,Bajra,89416.0,87422.0,977.7,Neutral,0
+1989,Jalgaon,Kharif Jowar,81228.0,94313.8,1161.1,Neutral,0
+1989,Jalgaon,Pigeonpea,68112.0,63276.0,929.0,Neutral,0
+1989,Jalgaon,Maize,51505.0,144636.3,2808.2,Neutral,0
+1989,Chhatrapati Sambhajinagar,Soybean,155405.0,228321.0,1469.2,Neutral,0
+1989,Chhatrapati Sambhajinagar,Cotton,216523.0,106442.7,491.6,Neutral,0
+1989,Chhatrapati Sambhajinagar,Bajra,101117.0,103594.4,1024.5,Neutral,0
+1989,Chhatrapati Sambhajinagar,Kharif Jowar,96080.0,111885.2,1164.5,Neutral,0
+1989,Chhatrapati Sambhajinagar,Pigeonpea,48534.0,48699.0,1003.4,Neutral,0
+1989,Chhatrapati Sambhajinagar,Maize,65922.0,190567.3,2890.8,Neutral,0
+1989,Beed,Soybean,129141.0,195454.9,1513.5,Neutral,0
+1989,Beed,Cotton,197304.0,85038.0,431.0,Neutral,0
+1989,Beed,Bajra,58946.0,61109.3,1036.7,Neutral,0
+1989,Beed,Kharif Jowar,79816.0,95747.3,1199.6,Neutral,0
+1989,Beed,Pigeonpea,68396.0,62712.3,916.9,Neutral,0
+1989,Beed,Maize,65659.0,185572.0,2826.3,Neutral,0
+1989,Jalna,Soybean,192365.0,274427.9,1426.6,Neutral,0
+1989,Jalna,Cotton,155934.0,70341.8,451.1,Neutral,0
+1989,Jalna,Bajra,111969.0,106908.0,954.8,Neutral,0
+1989,Jalna,Kharif Jowar,92264.0,104184.5,1129.2,Neutral,0
+1989,Jalna,Pigeonpea,65534.0,59786.7,912.3,Neutral,0
+1989,Jalna,Maize,28269.0,78816.8,2788.1,Neutral,0
+1990,Ahmednagar,Soybean,151545.0,206040.6,1359.6,Neutral,0
+1990,Ahmednagar,Cotton,178422.0,73063.8,409.5,Neutral,0
+1990,Ahmednagar,Bajra,50293.0,48336.6,961.1,Neutral,0
+1990,Ahmednagar,Kharif Jowar,125806.0,145129.8,1153.6,Neutral,0
+1990,Ahmednagar,Pigeonpea,68525.0,56930.6,830.8,Neutral,0
+1990,Ahmednagar,Maize,54829.0,145022.7,2645.0,Neutral,0
+1990,Solapur,Soybean,136982.0,183706.6,1341.1,Neutral,0
+1990,Solapur,Cotton,198052.0,86548.7,437.0,Neutral,0
+1990,Solapur,Bajra,112392.0,108480.8,965.2,Neutral,0
+1990,Solapur,Kharif Jowar,120551.0,138464.9,1148.6,Neutral,0
+1990,Solapur,Pigeonpea,69115.0,58367.6,844.5,Neutral,0
+1990,Solapur,Maize,63562.0,169335.5,2664.1,Neutral,0
+1990,Pune,Soybean,156226.0,223700.0,1431.9,Neutral,0
+1990,Pune,Cotton,129761.0,51489.2,396.8,Neutral,0
+1990,Pune,Bajra,127909.0,126514.8,989.1,Neutral,0
+1990,Pune,Kharif Jowar,46871.0,51506.5,1098.9,Neutral,0
+1990,Pune,Pigeonpea,51726.0,46496.5,898.9,Neutral,0
+1990,Pune,Maize,46809.0,122789.4,2623.2,Neutral,0
+1990,Jalgaon,Soybean,142116.0,196830.7,1385.0,Neutral,0
+1990,Jalgaon,Cotton,96456.0,35765.9,370.8,Neutral,0
+1990,Jalgaon,Bajra,85035.0,85171.1,1001.6,Neutral,0
+1990,Jalgaon,Kharif Jowar,60662.0,72333.4,1192.4,Neutral,0
+1990,Jalgaon,Pigeonpea,52196.0,41976.0,804.2,Neutral,0
+1990,Jalgaon,Maize,64814.0,170175.6,2625.6,Neutral,0
+1990,Chhatrapati Sambhajinagar,Soybean,156842.0,211078.0,1345.8,Neutral,0
+1990,Chhatrapati Sambhajinagar,Cotton,113841.0,50044.5,439.6,Neutral,0
+1990,Chhatrapati Sambhajinagar,Bajra,92370.0,90245.5,977.0,Neutral,0
+1990,Chhatrapati Sambhajinagar,Kharif Jowar,47625.0,52025.6,1092.4,Neutral,0
+1990,Chhatrapati Sambhajinagar,Pigeonpea,26900.0,23629.0,878.4,Neutral,0
+1990,Chhatrapati Sambhajinagar,Maize,65605.0,177205.7,2701.1,Neutral,0
+1990,Beed,Soybean,201964.0,280204.9,1387.4,Neutral,0
+1990,Beed,Cotton,134579.0,68312.3,507.6,Neutral,0
+1990,Beed,Bajra,89229.0,92432.3,1035.9,Neutral,0
+1990,Beed,Kharif Jowar,95492.0,108087.4,1131.9,Neutral,0
+1990,Beed,Pigeonpea,47123.0,39993.3,848.7,Neutral,0
+1990,Beed,Maize,62740.0,163870.6,2611.9,Neutral,0
+1990,Jalna,Soybean,102820.0,133995.0,1303.2,Neutral,0
+1990,Jalna,Cotton,153611.0,72734.8,473.5,Neutral,0
+1990,Jalna,Bajra,121517.0,125369.1,1031.7,Neutral,0
+1990,Jalna,Kharif Jowar,51634.0,59740.5,1157.0,Neutral,0
+1990,Jalna,Pigeonpea,33055.0,27501.8,832.0,Neutral,0
+1990,Jalna,Maize,37563.0,98993.5,2635.4,Neutral,0
+1991,Ahmednagar,Soybean,116217.0,128501.1,1105.7,Strong El Niño,0
+1991,Ahmednagar,Cotton,148340.0,49708.7,335.1,Strong El Niño,0
+1991,Ahmednagar,Bajra,65497.0,58475.7,892.8,Strong El Niño,0
+1991,Ahmednagar,Kharif Jowar,82350.0,87982.7,1068.4,Strong El Niño,0
+1991,Ahmednagar,Pigeonpea,57589.0,44671.8,775.7,Strong El Niño,0
+1991,Ahmednagar,Maize,49799.0,112655.3,2262.2,Strong El Niño,0
+1991,Solapur,Soybean,83094.0,100552.0,1210.1,Strong El Niño,0
+1991,Solapur,Cotton,92898.0,27795.1,299.2,Strong El Niño,0
+1991,Solapur,Bajra,50500.0,42642.2,844.4,Strong El Niño,0
+1991,Solapur,Kharif Jowar,68054.0,67264.6,988.4,Strong El Niño,0
+1991,Solapur,Pigeonpea,49989.0,37696.7,754.1,Strong El Niño,0
+1991,Solapur,Maize,37781.0,87149.4,2306.7,Strong El Niño,0
+1991,Pune,Soybean,110133.0,114978.9,1044.0,Strong El Niño,0
+1991,Pune,Cotton,195540.0,78685.3,402.4,Strong El Niño,0
+1991,Pune,Bajra,112557.0,105330.8,935.8,Strong El Niño,0
+1991,Pune,Kharif Jowar,44628.0,45011.8,1008.6,Strong El Niño,0
+1991,Pune,Pigeonpea,61133.0,43581.7,712.9,Strong El Niño,0
+1991,Pune,Maize,61994.0,145685.9,2350.0,Strong El Niño,0
+1991,Jalgaon,Soybean,132119.0,155094.5,1173.9,Strong El Niño,0
+1991,Jalgaon,Cotton,131559.0,47006.0,357.3,Strong El Niño,0
+1991,Jalgaon,Bajra,67370.0,64116.0,951.7,Strong El Niño,0
+1991,Jalgaon,Kharif Jowar,56746.0,57466.7,1012.7,Strong El Niño,0
+1991,Jalgaon,Pigeonpea,74249.0,57156.9,769.8,Strong El Niño,0
+1991,Jalgaon,Maize,52371.0,119578.7,2283.3,Strong El Niño,0
+1991,Chhatrapati Sambhajinagar,Soybean,183776.0,187433.1,1019.9,Strong El Niño,0
+1991,Chhatrapati Sambhajinagar,Cotton,221267.0,71004.6,320.9,Strong El Niño,0
+1991,Chhatrapati Sambhajinagar,Bajra,45679.0,42518.0,930.8,Strong El Niño,0
+1991,Chhatrapati Sambhajinagar,Kharif Jowar,119058.0,126034.8,1058.6,Strong El Niño,0
+1991,Chhatrapati Sambhajinagar,Pigeonpea,44914.0,35971.6,800.9,Strong El Niño,0
+1991,Chhatrapati Sambhajinagar,Maize,33742.0,79030.5,2342.2,Strong El Niño,0
+1991,Beed,Soybean,185209.0,209138.0,1129.2,Strong El Niño,0
+1991,Beed,Cotton,102246.0,35326.0,345.5,Strong El Niño,0
+1991,Beed,Bajra,48250.0,44568.5,923.7,Strong El Niño,0
+1991,Beed,Kharif Jowar,85808.0,88691.1,1033.6,Strong El Niño,0
+1991,Beed,Pigeonpea,56492.0,44679.5,790.9,Strong El Niño,0
+1991,Beed,Maize,71860.0,159371.1,2217.8,Strong El Niño,0
+1991,Jalna,Soybean,113239.0,127393.9,1125.0,Strong El Niño,0
+1991,Jalna,Cotton,132848.0,42790.3,322.1,Strong El Niño,0
+1991,Jalna,Bajra,81391.0,76116.9,935.2,Strong El Niño,0
+1991,Jalna,Kharif Jowar,87691.0,87664.7,999.7,Strong El Niño,0
+1991,Jalna,Pigeonpea,36057.0,28546.3,791.7,Strong El Niño,0
+1991,Jalna,Maize,59056.0,132385.8,2241.7,Strong El Niño,0
+1992,Ahmednagar,Soybean,221618.0,293932.0,1326.3,Neutral,0
+1992,Ahmednagar,Cotton,197637.0,80813.8,408.9,Neutral,0
+1992,Ahmednagar,Bajra,91455.0,89013.2,973.3,Neutral,0
+1992,Ahmednagar,Kharif Jowar,76940.0,84510.9,1098.4,Neutral,0
+1992,Ahmednagar,Pigeonpea,47378.0,41896.4,884.3,Neutral,0
+1992,Ahmednagar,Maize,58839.0,151263.3,2570.8,Neutral,0
+1992,Solapur,Soybean,155732.0,211857.8,1360.4,Neutral,0
+1992,Solapur,Cotton,180065.0,74114.8,411.6,Neutral,0
+1992,Solapur,Bajra,70448.0,67383.5,956.5,Neutral,0
+1992,Solapur,Kharif Jowar,109950.0,122297.4,1112.3,Neutral,0
+1992,Solapur,Pigeonpea,42742.0,36561.5,855.4,Neutral,0
+1992,Solapur,Maize,57383.0,149924.6,2612.7,Neutral,0
+1992,Pune,Soybean,181208.0,242438.2,1337.9,Neutral,0
+1992,Pune,Cotton,200665.0,73202.6,364.8,Neutral,0
+1992,Pune,Bajra,118112.0,117356.1,993.6,Neutral,0
+1992,Pune,Kharif Jowar,62011.0,67858.6,1094.3,Neutral,0
+1992,Pune,Pigeonpea,25816.0,21809.4,844.8,Neutral,0
+1992,Pune,Maize,57224.0,152130.0,2658.5,Neutral,0
+1992,Jalgaon,Soybean,166086.0,224182.9,1349.8,Neutral,0
+1992,Jalgaon,Cotton,97062.0,45328.0,467.0,Neutral,0
+1992,Jalgaon,Bajra,97688.0,97463.3,997.7,Neutral,0
+1992,Jalgaon,Kharif Jowar,94343.0,105267.9,1115.8,Neutral,0
+1992,Jalgaon,Pigeonpea,28171.0,25877.9,918.6,Neutral,0
+1992,Jalgaon,Maize,72817.0,190678.6,2618.6,Neutral,0
+1992,Chhatrapati Sambhajinagar,Soybean,159228.0,228205.6,1433.2,Neutral,0
+1992,Chhatrapati Sambhajinagar,Cotton,93098.0,37220.6,399.8,Neutral,0
+1992,Chhatrapati Sambhajinagar,Bajra,57773.0,52457.9,908.0,Neutral,0
+1992,Chhatrapati Sambhajinagar,Kharif Jowar,56685.0,66026.7,1164.8,Neutral,0
+1992,Chhatrapati Sambhajinagar,Pigeonpea,27266.0,23413.3,858.7,Neutral,0
+1992,Chhatrapati Sambhajinagar,Maize,66494.0,170590.4,2565.5,Neutral,0
+1992,Beed,Soybean,93127.0,120683.3,1295.9,Neutral,0
+1992,Beed,Cotton,177587.0,73432.2,413.5,Neutral,0
+1992,Beed,Bajra,87422.0,89913.5,1028.5,Neutral,0
+1992,Beed,Kharif Jowar,79940.0,93737.6,1172.6,Neutral,0
+1992,Beed,Pigeonpea,71070.0,63991.4,900.4,Neutral,0
+1992,Beed,Maize,38249.0,102977.8,2692.3,Neutral,0
+1992,Jalna,Soybean,100374.0,130094.7,1296.1,Neutral,0
+1992,Jalna,Cotton,159207.0,60403.1,379.4,Neutral,0
+1992,Jalna,Bajra,97983.0,98668.9,1007.0,Neutral,0
+1992,Jalna,Kharif Jowar,121508.0,139236.0,1145.9,Neutral,0
+1992,Jalna,Pigeonpea,41305.0,35576.0,861.3,Neutral,0
+1992,Jalna,Maize,31439.0,79518.7,2529.3,Neutral,0
+1993,Ahmednagar,Soybean,184795.0,256458.5,1387.8,Neutral,0
+1993,Ahmednagar,Cotton,107790.0,44517.3,413.0,Neutral,0
+1993,Ahmednagar,Bajra,129143.0,140791.7,1090.2,Neutral,0
+1993,Ahmednagar,Kharif Jowar,79621.0,93538.8,1174.8,Neutral,0
+1993,Ahmednagar,Pigeonpea,53407.0,47222.5,884.2,Neutral,0
+1993,Ahmednagar,Maize,50678.0,137154.9,2706.4,Neutral,0
+1993,Solapur,Soybean,223788.0,313773.2,1402.1,Neutral,0
+1993,Solapur,Cotton,188569.0,76766.4,407.1,Neutral,0
+1993,Solapur,Bajra,100459.0,103231.7,1027.6,Neutral,0
+1993,Solapur,Kharif Jowar,49263.0,56076.1,1138.3,Neutral,0
+1993,Solapur,Pigeonpea,51142.0,49045.2,959.0,Neutral,0
+1993,Solapur,Maize,36434.0,98371.8,2700.0,Neutral,0
+1993,Pune,Soybean,172862.0,236596.2,1368.7,Neutral,0
+1993,Pune,Cotton,186875.0,92035.9,492.5,Neutral,0
+1993,Pune,Bajra,87025.0,88600.2,1018.1,Neutral,0
+1993,Pune,Kharif Jowar,55278.0,63072.2,1141.0,Neutral,0
+1993,Pune,Pigeonpea,66311.0,56841.8,857.2,Neutral,0
+1993,Pune,Maize,49292.0,135799.5,2755.0,Neutral,0
+1993,Jalgaon,Soybean,154403.0,209756.5,1358.5,Neutral,0
+1993,Jalgaon,Cotton,91916.0,41353.0,449.9,Neutral,0
+1993,Jalgaon,Bajra,113551.0,119887.1,1055.8,Neutral,0
+1993,Jalgaon,Kharif Jowar,91133.0,110589.9,1213.5,Neutral,0
+1993,Jalgaon,Pigeonpea,30935.0,28890.2,933.9,Neutral,0
+1993,Jalgaon,Maize,67353.0,185166.9,2749.2,Neutral,0
+1993,Chhatrapati Sambhajinagar,Soybean,126057.0,182152.4,1445.0,Neutral,0
+1993,Chhatrapati Sambhajinagar,Cotton,157471.0,72468.2,460.2,Neutral,0
+1993,Chhatrapati Sambhajinagar,Bajra,57910.0,61158.8,1056.1,Neutral,0
+1993,Chhatrapati Sambhajinagar,Kharif Jowar,47055.0,55948.4,1189.0,Neutral,0
+1993,Chhatrapati Sambhajinagar,Pigeonpea,45547.0,38505.4,845.4,Neutral,0
+1993,Chhatrapati Sambhajinagar,Maize,53984.0,142960.4,2648.2,Neutral,0
+1993,Beed,Soybean,148645.0,208504.3,1402.7,Neutral,0
+1993,Beed,Cotton,162885.0,75106.3,461.1,Neutral,0
+1993,Beed,Bajra,102608.0,104506.2,1018.5,Neutral,0
+1993,Beed,Kharif Jowar,93372.0,107191.1,1148.0,Neutral,0
+1993,Beed,Pigeonpea,66742.0,61342.6,919.1,Neutral,0
+1993,Beed,Maize,26221.0,72181.2,2752.8,Neutral,0
+1993,Jalna,Soybean,184189.0,256225.3,1391.1,Neutral,0
+1993,Jalna,Cotton,188168.0,86105.7,457.6,Neutral,0
+1993,Jalna,Bajra,116571.0,123495.3,1059.4,Neutral,0
+1993,Jalna,Kharif Jowar,125416.0,139525.3,1112.5,Neutral,0
+1993,Jalna,Pigeonpea,68554.0,61726.0,900.4,Neutral,0
+1993,Jalna,Maize,64628.0,176557.2,2731.9,Neutral,0
+1994,Ahmednagar,Soybean,178671.0,231021.6,1293.0,Moderate El Niño,0
+1994,Ahmednagar,Cotton,165042.0,62649.9,379.6,Moderate El Niño,0
+1994,Ahmednagar,Bajra,104648.0,107274.7,1025.1,Moderate El Niño,0
+1994,Ahmednagar,Kharif Jowar,78425.0,86369.5,1101.3,Moderate El Niño,0
+1994,Ahmednagar,Pigeonpea,30523.0,24632.1,807.0,Moderate El Niño,0
+1994,Ahmednagar,Maize,63538.0,160827.4,2531.2,Moderate El Niño,0
+1994,Solapur,Soybean,162566.0,216976.8,1334.7,Moderate El Niño,0
+1994,Solapur,Cotton,103029.0,42829.2,415.7,Moderate El Niño,0
+1994,Solapur,Bajra,56780.0,53509.5,942.4,Moderate El Niño,0
+1994,Solapur,Kharif Jowar,118865.0,131429.0,1105.7,Moderate El Niño,0
+1994,Solapur,Pigeonpea,38162.0,31579.1,827.5,Moderate El Niño,0
+1994,Solapur,Maize,66776.0,170679.5,2556.0,Moderate El Niño,0
+1994,Pune,Soybean,169253.0,222229.2,1313.0,Moderate El Niño,0
+1994,Pune,Cotton,136041.0,54443.6,400.2,Moderate El Niño,0
+1994,Pune,Bajra,66078.0,68562.5,1037.6,Moderate El Niño,0
+1994,Pune,Kharif Jowar,78818.0,87708.7,1112.8,Moderate El Niño,0
+1994,Pune,Pigeonpea,53765.0,44528.2,828.2,Moderate El Niño,0
+1994,Pune,Maize,30243.0,76030.9,2514.0,Moderate El Niño,0
+1994,Jalgaon,Soybean,209635.0,272232.0,1298.6,Moderate El Niño,0
+1994,Jalgaon,Cotton,97791.0,39820.5,407.2,Moderate El Niño,0
+1994,Jalgaon,Bajra,80152.0,83622.6,1043.3,Moderate El Niño,0
+1994,Jalgaon,Kharif Jowar,89001.0,91555.3,1028.7,Moderate El Niño,0
+1994,Jalgaon,Pigeonpea,49644.0,43269.7,871.6,Moderate El Niño,0
+1994,Jalgaon,Maize,41690.0,107664.4,2582.5,Moderate El Niño,0
+1994,Chhatrapati Sambhajinagar,Soybean,178639.0,246539.7,1380.1,Moderate El Niño,0
+1994,Chhatrapati Sambhajinagar,Cotton,214497.0,96330.6,449.1,Moderate El Niño,0
+1994,Chhatrapati Sambhajinagar,Bajra,87303.0,86691.9,993.0,Moderate El Niño,0
+1994,Chhatrapati Sambhajinagar,Kharif Jowar,75486.0,80890.8,1071.6,Moderate El Niño,0
+1994,Chhatrapati Sambhajinagar,Pigeonpea,46331.0,38575.2,832.6,Moderate El Niño,0
+1994,Chhatrapati Sambhajinagar,Maize,32079.0,82087.0,2558.9,Moderate El Niño,0
+1994,Beed,Soybean,141932.0,192899.8,1359.1,Moderate El Niño,0
+1994,Beed,Cotton,169578.0,66610.2,392.8,Moderate El Niño,0
+1994,Beed,Bajra,82691.0,78821.1,953.2,Moderate El Niño,0
+1994,Beed,Kharif Jowar,95946.0,107306.0,1118.4,Moderate El Niño,0
+1994,Beed,Pigeonpea,54003.0,47376.8,877.3,Moderate El Niño,0
+1994,Beed,Maize,39039.0,98920.9,2533.9,Moderate El Niño,0
+1994,Jalna,Soybean,169381.0,213233.7,1258.9,Moderate El Niño,0
+1994,Jalna,Cotton,171062.0,64575.9,377.5,Moderate El Niño,0
+1994,Jalna,Bajra,90566.0,88763.7,980.1,Moderate El Niño,0
+1994,Jalna,Kharif Jowar,100169.0,106920.4,1067.4,Moderate El Niño,0
+1994,Jalna,Pigeonpea,65653.0,53218.3,810.6,Moderate El Niño,0
+1994,Jalna,Maize,72811.0,185828.2,2552.2,Moderate El Niño,0
+1995,Ahmednagar,Soybean,118787.0,188372.4,1585.8,Neutral,0
+1995,Ahmednagar,Cotton,153231.0,73244.4,478.0,Neutral,0
+1995,Ahmednagar,Bajra,61915.0,65704.2,1061.2,Neutral,0
+1995,Ahmednagar,Kharif Jowar,117526.0,149598.8,1272.9,Neutral,0
+1995,Ahmednagar,Pigeonpea,54942.0,56040.8,1020.0,Neutral,0
+1995,Ahmednagar,Maize,43427.0,130719.6,3010.1,Neutral,0
+1995,Solapur,Soybean,196276.0,311117.1,1585.1,Neutral,0
+1995,Solapur,Cotton,183789.0,83789.4,455.9,Neutral,0
+1995,Solapur,Bajra,120226.0,133871.7,1113.5,Neutral,0
+1995,Solapur,Kharif Jowar,70521.0,91910.0,1303.3,Neutral,0
+1995,Solapur,Pigeonpea,31970.0,31285.8,978.6,Neutral,0
+1995,Solapur,Maize,42229.0,127476.7,3018.7,Neutral,0
+1995,Pune,Soybean,189773.0,289384.8,1524.9,Neutral,0
+1995,Pune,Cotton,177933.0,83770.9,470.8,Neutral,0
+1995,Pune,Bajra,118773.0,128845.0,1084.8,Neutral,0
+1995,Pune,Kharif Jowar,117084.0,143767.4,1227.9,Neutral,0
+1995,Pune,Pigeonpea,48145.0,47408.4,984.7,Neutral,0
+1995,Pune,Maize,68772.0,207945.9,3023.7,Neutral,0
+1995,Jalgaon,Soybean,185470.0,294582.0,1588.3,Neutral,0
+1995,Jalgaon,Cotton,118935.0,52640.6,442.6,Neutral,0
+1995,Jalgaon,Bajra,54721.0,59169.8,1081.3,Neutral,0
+1995,Jalgaon,Kharif Jowar,90213.0,121228.2,1343.8,Neutral,0
+1995,Jalgaon,Pigeonpea,59070.0,60351.8,1021.7,Neutral,0
+1995,Jalgaon,Maize,43210.0,130265.2,3014.7,Neutral,0
+1995,Chhatrapati Sambhajinagar,Soybean,117260.0,179138.1,1527.7,Neutral,0
+1995,Chhatrapati Sambhajinagar,Cotton,156624.0,74819.3,477.7,Neutral,0
+1995,Chhatrapati Sambhajinagar,Bajra,119677.0,128257.8,1071.7,Neutral,0
+1995,Chhatrapati Sambhajinagar,Kharif Jowar,112407.0,137912.1,1226.9,Neutral,0
+1995,Chhatrapati Sambhajinagar,Pigeonpea,35053.0,35817.2,1021.8,Neutral,0
+1995,Chhatrapati Sambhajinagar,Maize,39413.0,120670.8,3061.7,Neutral,0
+1995,Beed,Soybean,167860.0,257430.1,1533.6,Neutral,0
+1995,Beed,Cotton,217979.0,103431.0,474.5,Neutral,0
+1995,Beed,Bajra,69284.0,78852.1,1138.1,Neutral,0
+1995,Beed,Kharif Jowar,62338.0,79586.9,1276.7,Neutral,0
+1995,Beed,Pigeonpea,35880.0,36066.6,1005.2,Neutral,0
+1995,Beed,Maize,49279.0,146082.7,2964.4,Neutral,0
+1995,Jalna,Soybean,180234.0,281543.5,1562.1,Neutral,0
+1995,Jalna,Cotton,207638.0,92025.2,443.2,Neutral,0
+1995,Jalna,Bajra,100563.0,110921.0,1103.0,Neutral,0
+1995,Jalna,Kharif Jowar,83553.0,109329.1,1308.5,Neutral,0
+1995,Jalna,Pigeonpea,39648.0,38609.2,973.8,Neutral,0
+1995,Jalna,Maize,51446.0,154533.5,3003.8,Neutral,0
+1996,Ahmednagar,Soybean,196746.0,309363.4,1572.4,Neutral,0
+1996,Ahmednagar,Cotton,146216.0,74570.2,510.0,Neutral,0
+1996,Ahmednagar,Bajra,116332.0,132513.8,1139.1,Neutral,0
+1996,Ahmednagar,Kharif Jowar,80044.0,107747.2,1346.1,Neutral,0
+1996,Ahmednagar,Pigeonpea,28561.0,26384.7,923.8,Neutral,0
+1996,Ahmednagar,Maize,53712.0,164337.2,3059.6,Neutral,0
+1996,Solapur,Soybean,209960.0,331316.9,1578.0,Neutral,0
+1996,Solapur,Cotton,201809.0,96020.7,475.8,Neutral,0
+1996,Solapur,Bajra,113668.0,120965.5,1064.2,Neutral,0
+1996,Solapur,Kharif Jowar,56888.0,72924.7,1281.9,Neutral,0
+1996,Solapur,Pigeonpea,56602.0,58022.7,1025.1,Neutral,0
+1996,Solapur,Maize,66498.0,199121.6,2994.4,Neutral,0
+1996,Pune,Soybean,165076.0,269024.4,1629.7,Neutral,0
+1996,Pune,Cotton,222527.0,100693.5,452.5,Neutral,0
+1996,Pune,Bajra,99730.0,107060.2,1073.5,Neutral,0
+1996,Pune,Kharif Jowar,57685.0,75019.3,1300.5,Neutral,0
+1996,Pune,Pigeonpea,27541.0,26301.7,955.0,Neutral,0
+1996,Pune,Maize,44548.0,133621.7,2999.5,Neutral,0
+1996,Jalgaon,Soybean,172718.0,269906.4,1562.7,Neutral,0
+1996,Jalgaon,Cotton,143508.0,76920.3,536.0,Neutral,0
+1996,Jalgaon,Bajra,124464.0,138279.5,1111.0,Neutral,0
+1996,Jalgaon,Kharif Jowar,50615.0,63020.7,1245.1,Neutral,0
+1996,Jalgaon,Pigeonpea,36520.0,35891.9,982.8,Neutral,0
+1996,Jalgaon,Maize,69474.0,213931.3,3079.3,Neutral,0
+1996,Chhatrapati Sambhajinagar,Soybean,203680.0,319757.2,1569.9,Neutral,0
+1996,Chhatrapati Sambhajinagar,Cotton,180045.0,90580.6,503.1,Neutral,0
+1996,Chhatrapati Sambhajinagar,Bajra,60298.0,70174.8,1163.8,Neutral,0
+1996,Chhatrapati Sambhajinagar,Kharif Jowar,109816.0,141036.7,1284.3,Neutral,0
+1996,Chhatrapati Sambhajinagar,Pigeonpea,64232.0,63621.8,990.5,Neutral,0
+1996,Chhatrapati Sambhajinagar,Maize,60419.0,183691.9,3040.3,Neutral,0
+1996,Beed,Soybean,103697.0,161259.2,1555.1,Neutral,0
+1996,Beed,Cotton,149728.0,74834.1,499.8,Neutral,0
+1996,Beed,Bajra,69867.0,79068.5,1131.7,Neutral,0
+1996,Beed,Kharif Jowar,99575.0,126281.0,1268.2,Neutral,0
+1996,Beed,Pigeonpea,62160.0,62794.0,1010.2,Neutral,0
+1996,Beed,Maize,26757.0,81261.0,3037.0,Neutral,0
+1996,Jalna,Soybean,203774.0,319415.7,1567.5,Neutral,0
+1996,Jalna,Cotton,212096.0,89356.0,421.3,Neutral,0
+1996,Jalna,Bajra,113571.0,124394.3,1095.3,Neutral,0
+1996,Jalna,Kharif Jowar,48795.0,61408.5,1258.5,Neutral,0
+1996,Jalna,Pigeonpea,69593.0,72856.9,1046.9,Neutral,0
+1996,Jalna,Maize,56060.0,168426.7,3004.4,Neutral,0
+1997,Ahmednagar,Soybean,185138.0,150943.0,815.3,Super El Niño,1
+1997,Ahmednagar,Cotton,111216.0,27637.2,248.5,Super El Niño,1
+1997,Ahmednagar,Bajra,113579.0,76881.6,676.9,Super El Niño,1
+1997,Ahmednagar,Kharif Jowar,98156.0,75972.7,774.0,Super El Niño,1
+1997,Ahmednagar,Pigeonpea,46038.0,26890.8,584.1,Super El Niño,1
+1997,Ahmednagar,Maize,59020.0,86039.4,1457.8,Super El Niño,1
+1997,Solapur,Soybean,104096.0,81850.7,786.3,Super El Niño,1
+1997,Solapur,Cotton,206539.0,46491.9,225.1,Super El Niño,1
+1997,Solapur,Bajra,111941.0,74496.7,665.5,Super El Niño,1
+1997,Solapur,Kharif Jowar,128900.0,114385.9,887.4,Super El Niño,1
+1997,Solapur,Pigeonpea,54168.0,38941.4,718.9,Super El Niño,1
+1997,Solapur,Maize,28269.0,51551.3,1823.6,Super El Niño,1
+1997,Pune,Soybean,112100.0,92168.6,822.2,Super El Niño,1
+1997,Pune,Cotton,215404.0,67076.8,311.4,Super El Niño,1
+1997,Pune,Bajra,96480.0,68057.0,705.4,Super El Niño,1
+1997,Pune,Kharif Jowar,124692.0,107347.3,860.9,Super El Niño,1
+1997,Pune,Pigeonpea,54015.0,32749.3,606.3,Super El Niño,1
+1997,Pune,Maize,53794.0,86091.9,1600.4,Super El Niño,1
+1997,Jalgaon,Soybean,155268.0,130751.2,842.1,Super El Niño,1
+1997,Jalgaon,Cotton,109552.0,37368.2,341.1,Super El Niño,1
+1997,Jalgaon,Bajra,129220.0,79224.8,613.1,Super El Niño,1
+1997,Jalgaon,Kharif Jowar,134186.0,108637.0,809.6,Super El Niño,1
+1997,Jalgaon,Pigeonpea,30070.0,16526.5,549.6,Super El Niño,1
+1997,Jalgaon,Maize,43311.0,62194.6,1436.0,Super El Niño,1
+1997,Chhatrapati Sambhajinagar,Soybean,117061.0,94620.4,808.3,Super El Niño,1
+1997,Chhatrapati Sambhajinagar,Cotton,224320.0,76448.3,340.8,Super El Niño,1
+1997,Chhatrapati Sambhajinagar,Bajra,107106.0,66834.1,624.0,Super El Niño,1
+1997,Chhatrapati Sambhajinagar,Kharif Jowar,84049.0,60986.0,725.6,Super El Niño,1
+1997,Chhatrapati Sambhajinagar,Pigeonpea,51134.0,28159.5,550.7,Super El Niño,1
+1997,Chhatrapati Sambhajinagar,Maize,24147.0,44464.3,1841.4,Super El Niño,1
+1997,Beed,Soybean,95047.0,64175.7,675.2,Super El Niño,1
+1997,Beed,Cotton,117273.0,31276.7,266.7,Super El Niño,1
+1997,Beed,Bajra,95780.0,65523.1,684.1,Super El Niño,1
+1997,Beed,Kharif Jowar,110295.0,72596.2,658.2,Super El Niño,1
+1997,Beed,Pigeonpea,32958.0,18021.4,546.8,Super El Niño,1
+1997,Beed,Maize,63292.0,116261.1,1836.9,Super El Niño,1
+1997,Jalna,Soybean,183928.0,137228.7,746.1,Super El Niño,1
+1997,Jalna,Cotton,104614.0,25076.0,239.7,Super El Niño,1
+1997,Jalna,Bajra,86395.0,62714.1,725.9,Super El Niño,1
+1997,Jalna,Kharif Jowar,101146.0,64510.9,637.8,Super El Niño,1
+1997,Jalna,Pigeonpea,39474.0,20171.2,511.0,Super El Niño,1
+1997,Jalna,Maize,56570.0,80165.3,1417.1,Super El Niño,1
+1998,Ahmednagar,Soybean,118871.0,198158.0,1667.0,La Niña,0
+1998,Ahmednagar,Cotton,173432.0,80836.7,466.1,La Niña,0
+1998,Ahmednagar,Bajra,117226.0,134329.3,1145.9,La Niña,0
+1998,Ahmednagar,Kharif Jowar,106015.0,136557.9,1288.1,La Niña,0
+1998,Ahmednagar,Pigeonpea,56317.0,58113.5,1031.9,La Niña,0
+1998,Ahmednagar,Maize,62014.0,192454.2,3103.4,La Niña,0
+1998,Solapur,Soybean,189598.0,310371.9,1637.0,La Niña,0
+1998,Solapur,Cotton,181003.0,90356.7,499.2,La Niña,0
+1998,Solapur,Bajra,99802.0,111977.8,1122.0,La Niña,0
+1998,Solapur,Kharif Jowar,45440.0,57590.7,1267.4,La Niña,0
+1998,Solapur,Pigeonpea,30800.0,30920.1,1003.9,La Niña,0
+1998,Solapur,Maize,30183.0,93138.7,3085.8,La Niña,0
+1998,Pune,Soybean,170308.0,273446.5,1605.6,La Niña,0
+1998,Pune,Cotton,119261.0,63160.6,529.6,La Niña,0
+1998,Pune,Bajra,128931.0,143887.0,1116.0,La Niña,0
+1998,Pune,Kharif Jowar,117233.0,157619.8,1344.5,La Niña,0
+1998,Pune,Pigeonpea,42877.0,42658.3,994.9,La Niña,0
+1998,Pune,Maize,48332.0,149616.5,3095.6,La Niña,0
+1998,Jalgaon,Soybean,118801.0,191709.2,1613.7,La Niña,0
+1998,Jalgaon,Cotton,189777.0,94584.9,498.4,La Niña,0
+1998,Jalgaon,Bajra,84037.0,94121.4,1120.0,La Niña,0
+1998,Jalgaon,Kharif Jowar,69736.0,91905.1,1317.9,La Niña,0
+1998,Jalgaon,Pigeonpea,80918.0,78587.6,971.2,La Niña,0
+1998,Jalgaon,Maize,74641.0,229289.7,3071.9,La Niña,0
+1998,Chhatrapati Sambhajinagar,Soybean,187371.0,308974.8,1649.0,La Niña,0
+1998,Chhatrapati Sambhajinagar,Cotton,174324.0,91415.5,524.4,La Niña,0
+1998,Chhatrapati Sambhajinagar,Bajra,120447.0,141838.4,1177.6,La Niña,0
+1998,Chhatrapati Sambhajinagar,Kharif Jowar,73034.0,92724.0,1269.6,La Niña,0
+1998,Chhatrapati Sambhajinagar,Pigeonpea,51852.0,52422.4,1011.0,La Niña,0
+1998,Chhatrapati Sambhajinagar,Maize,59469.0,185810.9,3124.5,La Niña,0
+1998,Beed,Soybean,173311.0,288666.8,1665.6,La Niña,0
+1998,Beed,Cotton,216771.0,113696.4,524.5,La Niña,0
+1998,Beed,Bajra,88642.0,99598.2,1123.6,La Niña,0
+1998,Beed,Kharif Jowar,53686.0,69464.3,1293.9,La Niña,0
+1998,Beed,Pigeonpea,50822.0,52499.1,1033.0,La Niña,0
+1998,Beed,Maize,58007.0,179450.5,3093.6,La Niña,0
+1998,Jalna,Soybean,142783.0,227581.8,1593.9,La Niña,0
+1998,Jalna,Cotton,148721.0,69095.8,464.6,La Niña,0
+1998,Jalna,Bajra,85181.0,102762.4,1206.4,La Niña,0
+1998,Jalna,Kharif Jowar,81102.0,102512.9,1264.0,La Niña,0
+1998,Jalna,Pigeonpea,27519.0,28118.9,1021.8,La Niña,0
+1998,Jalna,Maize,71628.0,222498.1,3106.3,La Niña,0
+1999,Ahmednagar,Soybean,222818.0,361076.6,1620.5,La Niña,0
+1999,Ahmednagar,Cotton,218544.0,107414.4,491.5,La Niña,0
+1999,Ahmednagar,Bajra,114368.0,124889.9,1092.0,La Niña,0
+1999,Ahmednagar,Kharif Jowar,129131.0,164538.7,1274.2,La Niña,0
+1999,Ahmednagar,Pigeonpea,35570.0,36679.8,1031.2,La Niña,0
+1999,Ahmednagar,Maize,59569.0,187046.7,3140.0,La Niña,0
+1999,Solapur,Soybean,115862.0,189909.4,1639.1,La Niña,0
+1999,Solapur,Cotton,164726.0,83301.9,505.7,La Niña,0
+1999,Solapur,Bajra,79348.0,92662.6,1167.8,La Niña,0
+1999,Solapur,Kharif Jowar,113648.0,154618.1,1360.5,La Niña,0
+1999,Solapur,Pigeonpea,32182.0,34061.4,1058.4,La Niña,0
+1999,Solapur,Maize,78135.0,235999.0,3020.4,La Niña,0
+1999,Pune,Soybean,227629.0,382712.6,1681.3,La Niña,0
+1999,Pune,Cotton,103515.0,51674.7,499.2,La Niña,0
+1999,Pune,Bajra,47539.0,53467.1,1124.7,La Niña,0
+1999,Pune,Kharif Jowar,110871.0,154909.0,1397.2,La Niña,0
+1999,Pune,Pigeonpea,57898.0,59420.7,1026.3,La Niña,0
+1999,Pune,Maize,77450.0,246546.6,3183.3,La Niña,0
+1999,Jalgaon,Soybean,110463.0,185202.3,1676.6,La Niña,0
+1999,Jalgaon,Cotton,201780.0,94998.0,470.8,La Niña,0
+1999,Jalgaon,Bajra,122082.0,136707.4,1119.8,La Niña,0
+1999,Jalgaon,Kharif Jowar,125259.0,165905.5,1324.5,La Niña,0
+1999,Jalgaon,Pigeonpea,63246.0,64074.5,1013.1,La Niña,0
+1999,Jalgaon,Maize,74932.0,238141.4,3178.1,La Niña,0
+1999,Chhatrapati Sambhajinagar,Soybean,106224.0,165135.8,1554.6,La Niña,0
+1999,Chhatrapati Sambhajinagar,Cotton,141664.0,74175.3,523.6,La Niña,0
+1999,Chhatrapati Sambhajinagar,Bajra,129752.0,145257.4,1119.5,La Niña,0
+1999,Chhatrapati Sambhajinagar,Kharif Jowar,91287.0,123465.7,1352.5,La Niña,0
+1999,Chhatrapati Sambhajinagar,Pigeonpea,69311.0,74703.4,1077.8,La Niña,0
+1999,Chhatrapati Sambhajinagar,Maize,35717.0,110658.4,3098.2,La Niña,0
+1999,Beed,Soybean,150024.0,232522.2,1549.9,La Niña,0
+1999,Beed,Cotton,184267.0,99725.3,541.2,La Niña,0
+1999,Beed,Bajra,84012.0,98260.4,1169.6,La Niña,0
+1999,Beed,Kharif Jowar,110859.0,138285.5,1247.4,La Niña,0
+1999,Beed,Pigeonpea,70216.0,69871.9,995.1,La Niña,0
+1999,Beed,Maize,67650.0,211954.2,3133.1,La Niña,0
+1999,Jalna,Soybean,103088.0,172950.7,1677.7,La Niña,0
+1999,Jalna,Cotton,150343.0,83846.3,557.7,La Niña,0
+1999,Jalna,Bajra,59948.0,67405.5,1124.4,La Niña,0
+1999,Jalna,Kharif Jowar,93500.0,123756.6,1323.6,La Niña,0
+1999,Jalna,Pigeonpea,64546.0,65469.0,1014.3,La Niña,0
+1999,Jalna,Maize,29726.0,93770.7,3154.5,La Niña,0
+2000,Ahmednagar,Soybean,84596.0,140936.9,1666.0,La Niña,0
+2000,Ahmednagar,Cotton,230808.0,126113.5,546.4,La Niña,0
+2000,Ahmednagar,Bajra,50715.0,57475.3,1133.3,La Niña,0
+2000,Ahmednagar,Kharif Jowar,125004.0,163830.2,1310.6,La Niña,0
+2000,Ahmednagar,Pigeonpea,46988.0,48346.0,1028.9,La Niña,0
+2000,Ahmednagar,Maize,30954.0,97929.2,3163.7,La Niña,0
+2000,Solapur,Soybean,144043.0,230166.3,1597.9,La Niña,0
+2000,Solapur,Cotton,107516.0,51962.5,483.3,La Niña,0
+2000,Solapur,Bajra,83732.0,98242.8,1173.3,La Niña,0
+2000,Solapur,Kharif Jowar,135438.0,186308.5,1375.6,La Niña,0
+2000,Solapur,Pigeonpea,68101.0,71056.6,1043.4,La Niña,0
+2000,Solapur,Maize,69747.0,222548.7,3190.8,La Niña,0
+2000,Pune,Soybean,133176.0,222483.8,1670.6,La Niña,0
+2000,Pune,Cotton,162673.0,89323.7,549.1,La Niña,0
+2000,Pune,Bajra,89043.0,99487.7,1117.3,La Niña,0
+2000,Pune,Kharif Jowar,60232.0,81855.3,1359.0,La Niña,0
+2000,Pune,Pigeonpea,64301.0,70969.0,1103.7,La Niña,0
+2000,Pune,Maize,62405.0,200444.9,3212.0,La Niña,0
+2000,Jalgaon,Soybean,195848.0,320936.1,1638.7,La Niña,0
+2000,Jalgaon,Cotton,161024.0,81075.6,503.5,La Niña,0
+2000,Jalgaon,Bajra,117552.0,134397.2,1143.3,La Niña,0
+2000,Jalgaon,Kharif Jowar,103613.0,142043.1,1370.9,La Niña,0
+2000,Jalgaon,Pigeonpea,40603.0,42884.9,1056.2,La Niña,0
+2000,Jalgaon,Maize,43070.0,134658.4,3126.5,La Niña,0
+2000,Chhatrapati Sambhajinagar,Soybean,155759.0,249884.2,1604.3,La Niña,0
+2000,Chhatrapati Sambhajinagar,Cotton,193988.0,103550.8,533.8,La Niña,0
+2000,Chhatrapati Sambhajinagar,Bajra,100011.0,108341.9,1083.3,La Niña,0
+2000,Chhatrapati Sambhajinagar,Kharif Jowar,110046.0,145799.9,1324.9,La Niña,0
+2000,Chhatrapati Sambhajinagar,Pigeonpea,79429.0,82097.8,1033.6,La Niña,0
+2000,Chhatrapati Sambhajinagar,Maize,41737.0,131509.1,3150.9,La Niña,0
+2000,Beed,Soybean,110402.0,183907.7,1665.8,La Niña,0
+2000,Beed,Cotton,134889.0,61779.2,458.0,La Niña,0
+2000,Beed,Bajra,121291.0,136731.3,1127.3,La Niña,0
+2000,Beed,Kharif Jowar,85689.0,116305.7,1357.3,La Niña,0
+2000,Beed,Pigeonpea,41434.0,44665.9,1078.0,La Niña,0
+2000,Beed,Maize,63167.0,199051.9,3151.2,La Niña,0
+2000,Jalna,Soybean,148714.0,243221.7,1635.5,La Niña,0
+2000,Jalna,Cotton,87289.0,44465.0,509.4,La Niña,0
+2000,Jalna,Bajra,75402.0,87964.0,1166.6,La Niña,0
+2000,Jalna,Kharif Jowar,44895.0,60783.3,1353.9,La Niña,0
+2000,Jalna,Pigeonpea,44693.0,47499.7,1062.8,La Niña,0
+2000,Jalna,Maize,39155.0,122570.8,3130.4,La Niña,0
+2001,Ahmednagar,Soybean,191892.0,319442.6,1664.7,Neutral,0
+2001,Ahmednagar,Cotton,147768.0,83385.5,564.3,Neutral,0
+2001,Ahmednagar,Bajra,77874.0,88675.1,1138.7,Neutral,0
+2001,Ahmednagar,Kharif Jowar,47710.0,64513.5,1352.2,Neutral,0
+2001,Ahmednagar,Pigeonpea,74010.0,80352.7,1085.7,Neutral,0
+2001,Ahmednagar,Maize,49495.0,159037.3,3213.2,Neutral,0
+2001,Solapur,Soybean,186476.0,312179.5,1674.1,Neutral,0
+2001,Solapur,Cotton,145318.0,76771.5,528.3,Neutral,0
+2001,Solapur,Bajra,44616.0,55466.6,1243.2,Neutral,0
+2001,Solapur,Kharif Jowar,108419.0,145498.3,1342.0,Neutral,0
+2001,Solapur,Pigeonpea,49502.0,52907.7,1068.8,Neutral,0
+2001,Solapur,Maize,46059.0,146417.0,3178.9,Neutral,0
+2001,Pune,Soybean,154437.0,263392.3,1705.5,Neutral,0
+2001,Pune,Cotton,188977.0,96132.6,508.7,Neutral,0
+2001,Pune,Bajra,61514.0,75674.5,1230.2,Neutral,0
+2001,Pune,Kharif Jowar,69646.0,94892.7,1362.5,Neutral,0
+2001,Pune,Pigeonpea,32310.0,33082.2,1023.9,Neutral,0
+2001,Pune,Maize,64329.0,205537.6,3195.1,Neutral,0
+2001,Jalgaon,Soybean,202005.0,342539.9,1695.7,Neutral,0
+2001,Jalgaon,Cotton,189593.0,91933.6,484.9,Neutral,0
+2001,Jalgaon,Bajra,83620.0,100536.3,1202.3,Neutral,0
+2001,Jalgaon,Kharif Jowar,81610.0,112687.1,1380.8,Neutral,0
+2001,Jalgaon,Pigeonpea,63514.0,66892.9,1053.2,Neutral,0
+2001,Jalgaon,Maize,68613.0,219170.5,3194.3,Neutral,0
+2001,Chhatrapati Sambhajinagar,Soybean,216225.0,366350.0,1694.3,Neutral,0
+2001,Chhatrapati Sambhajinagar,Cotton,191183.0,109242.0,571.4,Neutral,0
+2001,Chhatrapati Sambhajinagar,Bajra,91997.0,104766.2,1138.8,Neutral,0
+2001,Chhatrapati Sambhajinagar,Kharif Jowar,109560.0,149867.1,1367.9,Neutral,0
+2001,Chhatrapati Sambhajinagar,Pigeonpea,53945.0,57963.9,1074.5,Neutral,0
+2001,Chhatrapati Sambhajinagar,Maize,42379.0,135180.5,3189.8,Neutral,0
+2001,Beed,Soybean,173379.0,279434.9,1611.7,Neutral,0
+2001,Beed,Cotton,130282.0,71238.2,546.8,Neutral,0
+2001,Beed,Bajra,50539.0,55562.6,1099.4,Neutral,0
+2001,Beed,Kharif Jowar,83345.0,105064.7,1260.6,Neutral,0
+2001,Beed,Pigeonpea,33566.0,35076.5,1045.0,Neutral,0
+2001,Beed,Maize,35309.0,112978.2,3199.7,Neutral,0
+2001,Jalna,Soybean,147632.0,241452.1,1635.5,Neutral,0
+2001,Jalna,Cotton,91213.0,46336.2,508.0,Neutral,0
+2001,Jalna,Bajra,110035.0,125131.8,1137.2,Neutral,0
+2001,Jalna,Kharif Jowar,120871.0,155222.5,1284.2,Neutral,0
+2001,Jalna,Pigeonpea,37319.0,38121.4,1021.5,Neutral,0
+2001,Jalna,Maize,65898.0,212428.8,3223.6,Neutral,0
+2002,Ahmednagar,Soybean,197311.0,202283.2,1025.2,Moderate El Niño,0
+2002,Ahmednagar,Cotton,181293.0,57741.8,318.5,Moderate El Niño,0
+2002,Ahmednagar,Bajra,103679.0,79615.1,767.9,Moderate El Niño,0
+2002,Ahmednagar,Kharif Jowar,58896.0,45668.0,775.4,Moderate El Niño,0
+2002,Ahmednagar,Pigeonpea,51637.0,38381.8,743.3,Moderate El Niño,0
+2002,Ahmednagar,Maize,70849.0,156491.3,2208.8,Moderate El Niño,0
+2002,Solapur,Soybean,85269.0,88321.6,1035.8,Moderate El Niño,0
+2002,Solapur,Cotton,200976.0,72110.2,358.8,Moderate El Niño,0
+2002,Solapur,Bajra,49450.0,27395.3,554.0,Moderate El Niño,0
+2002,Solapur,Kharif Jowar,105726.0,93705.0,886.3,Moderate El Niño,0
+2002,Solapur,Pigeonpea,73773.0,52917.4,717.3,Moderate El Niño,0
+2002,Solapur,Maize,58015.0,108018.1,1861.9,Moderate El Niño,0
+2002,Pune,Soybean,105421.0,122667.9,1163.6,Moderate El Niño,0
+2002,Pune,Cotton,186855.0,69024.2,369.4,Moderate El Niño,0
+2002,Pune,Bajra,97600.0,66982.9,686.3,Moderate El Niño,0
+2002,Pune,Kharif Jowar,109163.0,93825.6,859.5,Moderate El Niño,0
+2002,Pune,Pigeonpea,59648.0,42624.5,714.6,Moderate El Niño,0
+2002,Pune,Maize,42124.0,85010.4,2018.1,Moderate El Niño,0
+2002,Jalgaon,Soybean,132086.0,146047.5,1105.7,Moderate El Niño,0
+2002,Jalgaon,Cotton,115544.0,34894.3,302.0,Moderate El Niño,0
+2002,Jalgaon,Bajra,71529.0,60942.7,852.0,Moderate El Niño,0
+2002,Jalgaon,Kharif Jowar,88326.0,78831.0,892.5,Moderate El Niño,0
+2002,Jalgaon,Pigeonpea,58029.0,40063.2,690.4,Moderate El Niño,0
+2002,Jalgaon,Maize,66487.0,146916.3,2209.7,Moderate El Niño,0
+2002,Chhatrapati Sambhajinagar,Soybean,110386.0,100959.0,914.6,Moderate El Niño,0
+2002,Chhatrapati Sambhajinagar,Cotton,195209.0,75409.2,386.3,Moderate El Niño,0
+2002,Chhatrapati Sambhajinagar,Bajra,59161.0,48884.7,826.3,Moderate El Niño,0
+2002,Chhatrapati Sambhajinagar,Kharif Jowar,68038.0,51940.2,763.4,Moderate El Niño,0
+2002,Chhatrapati Sambhajinagar,Pigeonpea,49216.0,28633.9,581.8,Moderate El Niño,0
+2002,Chhatrapati Sambhajinagar,Maize,32960.0,57268.0,1737.5,Moderate El Niño,0
+2002,Beed,Soybean,126804.0,144886.3,1142.6,Moderate El Niño,0
+2002,Beed,Cotton,120712.0,44446.2,368.2,Moderate El Niño,0
+2002,Beed,Bajra,116148.0,83034.2,714.9,Moderate El Niño,0
+2002,Beed,Kharif Jowar,139099.0,97397.1,700.2,Moderate El Niño,0
+2002,Beed,Pigeonpea,53875.0,32314.2,599.8,Moderate El Niño,0
+2002,Beed,Maize,57752.0,100511.6,1740.4,Moderate El Niño,0
+2002,Jalna,Soybean,95942.0,85138.9,887.4,Moderate El Niño,0
+2002,Jalna,Cotton,187288.0,73847.7,394.3,Moderate El Niño,0
+2002,Jalna,Bajra,122482.0,98083.6,800.8,Moderate El Niño,0
+2002,Jalna,Kharif Jowar,112834.0,105138.7,931.8,Moderate El Niño,0
+2002,Jalna,Pigeonpea,25807.0,12418.3,481.2,Moderate El Niño,0
+2002,Jalna,Maize,25995.0,48023.2,1847.4,Moderate El Niño,0
+2003,Ahmednagar,Soybean,124529.0,192073.5,1542.4,Neutral,0
+2003,Ahmednagar,Cotton,83439.0,44347.8,531.5,Neutral,0
+2003,Ahmednagar,Bajra,63697.0,72015.8,1130.6,Neutral,0
+2003,Ahmednagar,Kharif Jowar,93650.0,119179.0,1272.6,Neutral,0
+2003,Ahmednagar,Pigeonpea,27740.0,28441.8,1025.3,Neutral,0
+2003,Ahmednagar,Maize,60117.0,186026.0,3094.4,Neutral,0
+2003,Solapur,Soybean,132990.0,215616.7,1621.3,Neutral,0
+2003,Solapur,Cotton,114150.0,53342.3,467.3,Neutral,0
+2003,Solapur,Bajra,45572.0,50120.1,1099.8,Neutral,0
+2003,Solapur,Kharif Jowar,103539.0,138400.6,1336.7,Neutral,0
+2003,Solapur,Pigeonpea,46184.0,47237.0,1022.8,Neutral,0
+2003,Solapur,Maize,35393.0,108437.1,3063.8,Neutral,0
+2003,Pune,Soybean,158855.0,245176.8,1543.4,Neutral,0
+2003,Pune,Cotton,116269.0,56681.1,487.5,Neutral,0
+2003,Pune,Bajra,71659.0,86807.7,1211.4,Neutral,0
+2003,Pune,Kharif Jowar,54936.0,70015.9,1274.5,Neutral,0
+2003,Pune,Pigeonpea,57290.0,58292.6,1017.5,Neutral,0
+2003,Pune,Maize,30073.0,91578.3,3045.2,Neutral,0
+2003,Jalgaon,Soybean,115320.0,182666.9,1584.0,Neutral,0
+2003,Jalgaon,Cotton,102138.0,56032.9,548.6,Neutral,0
+2003,Jalgaon,Bajra,105863.0,119889.8,1132.5,Neutral,0
+2003,Jalgaon,Kharif Jowar,102816.0,135264.7,1315.6,Neutral,0
+2003,Jalgaon,Pigeonpea,40265.0,41456.8,1029.6,Neutral,0
+2003,Jalgaon,Maize,39002.0,118199.5,3030.6,Neutral,0
+2003,Chhatrapati Sambhajinagar,Soybean,197710.0,299550.4,1515.1,Neutral,0
+2003,Chhatrapati Sambhajinagar,Cotton,81520.0,39667.6,486.6,Neutral,0
+2003,Chhatrapati Sambhajinagar,Bajra,66722.0,77337.5,1159.1,Neutral,0
+2003,Chhatrapati Sambhajinagar,Kharif Jowar,113018.0,143871.9,1273.0,Neutral,0
+2003,Chhatrapati Sambhajinagar,Pigeonpea,54794.0,53051.6,968.2,Neutral,0
+2003,Chhatrapati Sambhajinagar,Maize,56662.0,176213.2,3109.9,Neutral,0
+2003,Beed,Soybean,106142.0,168107.7,1583.8,Neutral,0
+2003,Beed,Cotton,205544.0,102566.5,499.0,Neutral,0
+2003,Beed,Bajra,48883.0,55956.4,1144.7,Neutral,0
+2003,Beed,Kharif Jowar,74067.0,101042.2,1364.2,Neutral,0
+2003,Beed,Pigeonpea,70312.0,70185.4,998.2,Neutral,0
+2003,Beed,Maize,41627.0,126292.2,3033.9,Neutral,0
+2003,Jalna,Soybean,151336.0,236992.2,1566.0,Neutral,0
+2003,Jalna,Cotton,202715.0,94363.8,465.5,Neutral,0
+2003,Jalna,Bajra,130801.0,147321.2,1126.3,Neutral,0
+2003,Jalna,Kharif Jowar,54314.0,70456.1,1297.2,Neutral,0
+2003,Jalna,Pigeonpea,47467.0,48107.8,1013.5,Neutral,0
+2003,Jalna,Maize,62287.0,191258.5,3070.6,Neutral,0
+2004,Ahmednagar,Soybean,99681.0,142942.6,1434.0,Weak El Niño,0
+2004,Ahmednagar,Cotton,147139.0,60783.1,413.1,Weak El Niño,0
+2004,Ahmednagar,Bajra,95458.0,109089.4,1142.8,Weak El Niño,0
+2004,Ahmednagar,Kharif Jowar,96053.0,115129.1,1198.6,Weak El Niño,0
+2004,Ahmednagar,Pigeonpea,38041.0,36732.4,965.6,Weak El Niño,0
+2004,Ahmednagar,Maize,32076.0,87067.1,2714.4,Weak El Niño,0
+2004,Solapur,Soybean,107398.0,144450.3,1345.0,Weak El Niño,0
+2004,Solapur,Cotton,180603.0,79031.9,437.6,Weak El Niño,0
+2004,Solapur,Bajra,84872.0,94471.0,1113.1,Weak El Niño,0
+2004,Solapur,Kharif Jowar,89345.0,111600.8,1249.1,Weak El Niño,0
+2004,Solapur,Pigeonpea,57660.0,52268.8,906.5,Weak El Niño,0
+2004,Solapur,Maize,45919.0,128926.8,2807.7,Weak El Niño,0
+2004,Pune,Soybean,102547.0,144140.1,1405.6,Weak El Niño,0
+2004,Pune,Cotton,131328.0,53069.6,404.1,Weak El Niño,0
+2004,Pune,Bajra,82248.0,92948.5,1130.1,Weak El Niño,0
+2004,Pune,Kharif Jowar,53525.0,64861.6,1211.8,Weak El Niño,0
+2004,Pune,Pigeonpea,43295.0,42225.6,975.3,Weak El Niño,0
+2004,Pune,Maize,51273.0,137693.6,2685.5,Weak El Niño,0
+2004,Jalgaon,Soybean,169854.0,231392.1,1362.3,Weak El Niño,0
+2004,Jalgaon,Cotton,147822.0,70245.0,475.2,Weak El Niño,0
+2004,Jalgaon,Bajra,41558.0,44026.5,1059.4,Weak El Niño,0
+2004,Jalgaon,Kharif Jowar,53794.0,65349.0,1214.8,Weak El Niño,0
+2004,Jalgaon,Pigeonpea,55228.0,54372.0,984.5,Weak El Niño,0
+2004,Jalgaon,Maize,32018.0,86778.4,2710.3,Weak El Niño,0
+2004,Chhatrapati Sambhajinagar,Soybean,137840.0,186745.6,1354.8,Weak El Niño,0
+2004,Chhatrapati Sambhajinagar,Cotton,99292.0,41444.5,417.4,Weak El Niño,0
+2004,Chhatrapati Sambhajinagar,Bajra,126700.0,131324.5,1036.5,Weak El Niño,0
+2004,Chhatrapati Sambhajinagar,Kharif Jowar,70605.0,83984.6,1189.5,Weak El Niño,0
+2004,Chhatrapati Sambhajinagar,Pigeonpea,30948.0,26182.0,846.0,Weak El Niño,0
+2004,Chhatrapati Sambhajinagar,Maize,70809.0,195815.2,2765.4,Weak El Niño,0
+2004,Beed,Soybean,175475.0,252298.0,1437.8,Weak El Niño,0
+2004,Beed,Cotton,108307.0,47276.0,436.5,Weak El Niño,0
+2004,Beed,Bajra,112911.0,122147.1,1081.8,Weak El Niño,0
+2004,Beed,Kharif Jowar,118342.0,145454.2,1229.1,Weak El Niño,0
+2004,Beed,Pigeonpea,64792.0,53343.3,823.3,Weak El Niño,0
+2004,Beed,Maize,52635.0,148799.1,2827.0,Weak El Niño,0
+2004,Jalna,Soybean,119568.0,169403.9,1416.8,Weak El Niño,0
+2004,Jalna,Cotton,176111.0,82032.5,465.8,Weak El Niño,0
+2004,Jalna,Bajra,96196.0,112039.5,1164.7,Weak El Niño,0
+2004,Jalna,Kharif Jowar,71284.0,86460.4,1212.9,Weak El Niño,0
+2004,Jalna,Pigeonpea,47427.0,44481.8,937.9,Weak El Niño,0
+2004,Jalna,Maize,57492.0,158126.0,2750.4,Weak El Niño,0
+2005,Ahmednagar,Soybean,115686.0,178040.8,1539.0,Neutral,0
+2005,Ahmednagar,Cotton,204960.0,103935.2,507.1,Neutral,0
+2005,Ahmednagar,Bajra,84235.0,101663.2,1206.9,Neutral,0
+2005,Ahmednagar,Kharif Jowar,82755.0,103278.2,1248.0,Neutral,0
+2005,Ahmednagar,Pigeonpea,74694.0,75030.1,1004.5,Neutral,0
+2005,Ahmednagar,Maize,64587.0,196105.5,3036.3,Neutral,0
+2005,Solapur,Soybean,140730.0,218328.5,1551.4,Neutral,0
+2005,Solapur,Cotton,116821.0,53702.6,459.7,Neutral,0
+2005,Solapur,Bajra,121244.0,137939.3,1137.7,Neutral,0
+2005,Solapur,Kharif Jowar,104564.0,136937.0,1309.6,Neutral,0
+2005,Solapur,Pigeonpea,74105.0,71059.3,958.9,Neutral,0
+2005,Solapur,Maize,69710.0,215850.0,3096.4,Neutral,0
+2005,Pune,Soybean,179310.0,289227.0,1613.0,Neutral,0
+2005,Pune,Cotton,82487.0,43495.4,527.3,Neutral,0
+2005,Pune,Bajra,55156.0,68183.8,1236.2,Neutral,0
+2005,Pune,Kharif Jowar,88114.0,106847.0,1212.6,Neutral,0
+2005,Pune,Pigeonpea,73858.0,73001.2,988.4,Neutral,0
+2005,Pune,Maize,75816.0,231860.5,3058.2,Neutral,0
+2005,Jalgaon,Soybean,120242.0,192555.5,1601.4,Neutral,0
+2005,Jalgaon,Cotton,107795.0,53929.8,500.3,Neutral,0
+2005,Jalgaon,Bajra,94506.0,115032.7,1217.2,Neutral,0
+2005,Jalgaon,Kharif Jowar,122743.0,166316.8,1355.0,Neutral,0
+2005,Jalgaon,Pigeonpea,25328.0,24439.0,964.9,Neutral,0
+2005,Jalgaon,Maize,43210.0,136764.0,3165.1,Neutral,0
+2005,Chhatrapati Sambhajinagar,Soybean,193243.0,304241.8,1574.4,Neutral,0
+2005,Chhatrapati Sambhajinagar,Cotton,112074.0,48841.8,435.8,Neutral,0
+2005,Chhatrapati Sambhajinagar,Bajra,114370.0,131525.5,1150.0,Neutral,0
+2005,Chhatrapati Sambhajinagar,Kharif Jowar,124780.0,169888.0,1361.5,Neutral,0
+2005,Chhatrapati Sambhajinagar,Pigeonpea,40250.0,41920.4,1041.5,Neutral,0
+2005,Chhatrapati Sambhajinagar,Maize,49661.0,149529.3,3011.0,Neutral,0
+2005,Beed,Soybean,141359.0,228973.3,1619.8,Neutral,0
+2005,Beed,Cotton,134904.0,66251.4,491.1,Neutral,0
+2005,Beed,Bajra,63234.0,75412.9,1192.6,Neutral,0
+2005,Beed,Kharif Jowar,96333.0,124240.7,1289.7,Neutral,0
+2005,Beed,Pigeonpea,27088.0,27307.4,1008.1,Neutral,0
+2005,Beed,Maize,36831.0,111469.0,3026.5,Neutral,0
+2005,Jalna,Soybean,194111.0,309645.9,1595.2,Neutral,0
+2005,Jalna,Cotton,127724.0,58254.9,456.1,Neutral,0
+2005,Jalna,Bajra,67454.0,79008.9,1171.3,Neutral,0
+2005,Jalna,Kharif Jowar,94618.0,129797.0,1371.8,Neutral,0
+2005,Jalna,Pigeonpea,26739.0,27035.8,1011.1,Neutral,0
+2005,Jalna,Maize,28691.0,89845.9,3131.5,Neutral,0
+2006,Ahmednagar,Soybean,180147.0,272058.0,1510.2,Moderate El Niño,0
+2006,Ahmednagar,Cotton,213637.0,88168.0,412.7,Moderate El Niño,0
+2006,Ahmednagar,Bajra,52739.0,62131.8,1178.1,Moderate El Niño,0
+2006,Ahmednagar,Kharif Jowar,54947.0,68035.4,1238.2,Moderate El Niño,0
+2006,Ahmednagar,Pigeonpea,62782.0,61457.3,978.9,Moderate El Niño,0
+2006,Ahmednagar,Maize,72284.0,215912.3,2987.0,Moderate El Niño,0
+2006,Solapur,Soybean,128243.0,192928.8,1504.4,Moderate El Niño,0
+2006,Solapur,Cotton,219831.0,108046.9,491.5,Moderate El Niño,0
+2006,Solapur,Bajra,68796.0,75352.3,1095.3,Moderate El Niño,0
+2006,Solapur,Kharif Jowar,119865.0,151485.4,1263.8,Moderate El Niño,0
+2006,Solapur,Pigeonpea,74820.0,70764.8,945.8,Moderate El Niño,0
+2006,Solapur,Maize,40530.0,113143.5,2791.6,Moderate El Niño,0
+2006,Pune,Soybean,221760.0,310907.5,1402.0,Moderate El Niño,0
+2006,Pune,Cotton,99246.0,47141.8,475.0,Moderate El Niño,0
+2006,Pune,Bajra,99790.0,109709.1,1099.4,Moderate El Niño,0
+2006,Pune,Kharif Jowar,117654.0,151785.4,1290.1,Moderate El Niño,0
+2006,Pune,Pigeonpea,44606.0,39757.3,891.3,Moderate El Niño,0
+2006,Pune,Maize,58202.0,174035.6,2990.2,Moderate El Niño,0
+2006,Jalgaon,Soybean,119318.0,187269.6,1569.5,Moderate El Niño,0
+2006,Jalgaon,Cotton,217931.0,99093.2,454.7,Moderate El Niño,0
+2006,Jalgaon,Bajra,103930.0,109479.9,1053.4,Moderate El Niño,0
+2006,Jalgaon,Kharif Jowar,67956.0,84054.8,1236.9,Moderate El Niño,0
+2006,Jalgaon,Pigeonpea,51713.0,46340.0,896.1,Moderate El Niño,0
+2006,Jalgaon,Maize,67184.0,197044.0,2932.9,Moderate El Niño,0
+2006,Chhatrapati Sambhajinagar,Soybean,176179.0,254490.6,1444.5,Moderate El Niño,0
+2006,Chhatrapati Sambhajinagar,Cotton,210894.0,88217.0,418.3,Moderate El Niño,0
+2006,Chhatrapati Sambhajinagar,Bajra,48034.0,54614.7,1137.0,Moderate El Niño,0
+2006,Chhatrapati Sambhajinagar,Kharif Jowar,118264.0,147759.0,1249.4,Moderate El Niño,0
+2006,Chhatrapati Sambhajinagar,Pigeonpea,46265.0,44039.7,951.9,Moderate El Niño,0
+2006,Chhatrapati Sambhajinagar,Maize,36106.0,109155.7,3023.2,Moderate El Niño,0
+2006,Beed,Soybean,120677.0,173002.5,1433.6,Moderate El Niño,0
+2006,Beed,Cotton,100797.0,45227.6,448.7,Moderate El Niño,0
+2006,Beed,Bajra,56714.0,64733.4,1141.4,Moderate El Niño,0
+2006,Beed,Kharif Jowar,80990.0,104201.7,1286.6,Moderate El Niño,0
+2006,Beed,Pigeonpea,44699.0,42718.8,955.7,Moderate El Niño,0
+2006,Beed,Maize,36627.0,109760.1,2996.7,Moderate El Niño,0
+2006,Jalna,Soybean,86680.0,128381.7,1481.1,Moderate El Niño,0
+2006,Jalna,Cotton,183715.0,68231.8,371.4,Moderate El Niño,0
+2006,Jalna,Bajra,83881.0,101420.5,1209.1,Moderate El Niño,0
+2006,Jalna,Kharif Jowar,83599.0,100017.8,1196.4,Moderate El Niño,0
+2006,Jalna,Pigeonpea,37471.0,37002.6,987.5,Moderate El Niño,0
+2006,Jalna,Maize,25826.0,74458.9,2883.1,Moderate El Niño,0
+2007,Ahmednagar,Soybean,87302.0,150919.0,1728.7,La Niña,0
+2007,Ahmednagar,Cotton,129624.0,64617.6,498.5,La Niña,0
+2007,Ahmednagar,Bajra,76921.0,88551.5,1151.2,La Niña,0
+2007,Ahmednagar,Kharif Jowar,70824.0,99040.3,1398.4,La Niña,0
+2007,Ahmednagar,Pigeonpea,50884.0,58923.7,1158.0,La Niña,0
+2007,Ahmednagar,Maize,37572.0,129597.1,3449.3,La Niña,0
+2007,Solapur,Soybean,114045.0,199396.3,1748.4,La Niña,0
+2007,Solapur,Cotton,163602.0,92157.0,563.3,La Niña,0
+2007,Solapur,Bajra,135557.0,170327.4,1256.5,La Niña,0
+2007,Solapur,Kharif Jowar,113029.0,154284.6,1365.0,La Niña,0
+2007,Solapur,Pigeonpea,56027.0,62218.0,1110.5,La Niña,0
+2007,Solapur,Maize,49181.0,167594.1,3407.7,La Niña,0
+2007,Pune,Soybean,138826.0,248915.0,1793.0,La Niña,0
+2007,Pune,Cotton,195005.0,102065.6,523.4,La Niña,0
+2007,Pune,Bajra,77060.0,98552.0,1278.9,La Niña,0
+2007,Pune,Kharif Jowar,89988.0,132930.3,1477.2,La Niña,0
+2007,Pune,Pigeonpea,37713.0,41352.3,1096.5,La Niña,0
+2007,Pune,Maize,67161.0,228797.4,3406.7,La Niña,0
+2007,Jalgaon,Soybean,219579.0,382748.2,1743.1,La Niña,0
+2007,Jalgaon,Cotton,93480.0,53723.0,574.7,La Niña,0
+2007,Jalgaon,Bajra,83307.0,101034.7,1212.8,La Niña,0
+2007,Jalgaon,Kharif Jowar,112785.0,162771.3,1443.2,La Niña,0
+2007,Jalgaon,Pigeonpea,30743.0,31324.0,1018.9,La Niña,0
+2007,Jalgaon,Maize,76761.0,257870.9,3359.4,La Niña,0
+2007,Chhatrapati Sambhajinagar,Soybean,153775.0,267445.5,1739.2,La Niña,0
+2007,Chhatrapati Sambhajinagar,Cotton,115336.0,57541.1,498.9,La Niña,0
+2007,Chhatrapati Sambhajinagar,Bajra,80426.0,97355.7,1210.5,La Niña,0
+2007,Chhatrapati Sambhajinagar,Kharif Jowar,131023.0,190140.6,1451.2,La Niña,0
+2007,Chhatrapati Sambhajinagar,Pigeonpea,59857.0,64747.3,1081.7,La Niña,0
+2007,Chhatrapati Sambhajinagar,Maize,26380.0,89124.8,3378.5,La Niña,0
+2007,Beed,Soybean,199371.0,351052.5,1760.8,La Niña,0
+2007,Beed,Cotton,128404.0,72753.7,566.6,La Niña,0
+2007,Beed,Bajra,113857.0,143220.7,1257.9,La Niña,0
+2007,Beed,Kharif Jowar,85083.0,123489.5,1451.4,La Niña,0
+2007,Beed,Pigeonpea,36787.0,41396.4,1125.3,La Niña,0
+2007,Beed,Maize,32577.0,110185.2,3382.3,La Niña,0
+2007,Jalna,Soybean,203106.0,354562.1,1745.7,La Niña,0
+2007,Jalna,Cotton,144373.0,76055.7,526.8,La Niña,0
+2007,Jalna,Bajra,94260.0,117325.4,1244.7,La Niña,0
+2007,Jalna,Kharif Jowar,57053.0,83987.7,1472.1,La Niña,0
+2007,Jalna,Pigeonpea,44622.0,49017.3,1098.5,La Niña,0
+2007,Jalna,Maize,53244.0,180326.8,3386.8,La Niña,0
+2008,Ahmednagar,Soybean,88504.0,159378.0,1800.8,Neutral,0
+2008,Ahmednagar,Cotton,168570.0,96826.6,574.4,Neutral,0
+2008,Ahmednagar,Bajra,108626.0,129395.3,1191.2,Neutral,0
+2008,Ahmednagar,Kharif Jowar,59969.0,85575.8,1427.0,Neutral,0
+2008,Ahmednagar,Pigeonpea,42810.0,47339.3,1105.8,Neutral,0
+2008,Ahmednagar,Maize,37311.0,129842.3,3480.0,Neutral,0
+2008,Solapur,Soybean,92305.0,166407.5,1802.8,Neutral,0
+2008,Solapur,Cotton,176333.0,84798.5,480.9,Neutral,0
+2008,Solapur,Bajra,112060.0,139492.3,1244.8,Neutral,0
+2008,Solapur,Kharif Jowar,104877.0,151809.5,1447.5,Neutral,0
+2008,Solapur,Pigeonpea,49779.0,55906.8,1123.1,Neutral,0
+2008,Solapur,Maize,59103.0,198060.1,3351.1,Neutral,0
+2008,Pune,Soybean,159453.0,277256.9,1738.8,Neutral,0
+2008,Pune,Cotton,141302.0,82068.2,580.8,Neutral,0
+2008,Pune,Bajra,64265.0,78698.9,1224.6,Neutral,0
+2008,Pune,Kharif Jowar,62934.0,92034.7,1462.4,Neutral,0
+2008,Pune,Pigeonpea,46536.0,53916.6,1158.6,Neutral,0
+2008,Pune,Maize,68588.0,233151.2,3399.3,Neutral,0
+2008,Jalgaon,Soybean,125717.0,216245.8,1720.1,Neutral,0
+2008,Jalgaon,Cotton,92606.0,53618.9,579.0,Neutral,0
+2008,Jalgaon,Bajra,74345.0,92633.9,1246.0,Neutral,0
+2008,Jalgaon,Kharif Jowar,120864.0,176110.9,1457.1,Neutral,0
+2008,Jalgaon,Pigeonpea,47747.0,50721.6,1062.3,Neutral,0
+2008,Jalgaon,Maize,63437.0,216789.6,3417.4,Neutral,0
+2008,Chhatrapati Sambhajinagar,Soybean,215629.0,376941.1,1748.1,Neutral,0
+2008,Chhatrapati Sambhajinagar,Cotton,98002.0,52646.7,537.2,Neutral,0
+2008,Chhatrapati Sambhajinagar,Bajra,100279.0,125880.2,1255.3,Neutral,0
+2008,Chhatrapati Sambhajinagar,Kharif Jowar,120504.0,175574.3,1457.0,Neutral,0
+2008,Chhatrapati Sambhajinagar,Pigeonpea,59809.0,64372.4,1076.3,Neutral,0
+2008,Chhatrapati Sambhajinagar,Maize,47213.0,159386.4,3375.9,Neutral,0
+2008,Beed,Soybean,171042.0,302556.2,1768.9,Neutral,0
+2008,Beed,Cotton,184067.0,104145.1,565.8,Neutral,0
+2008,Beed,Bajra,50207.0,64521.0,1285.1,Neutral,0
+2008,Beed,Kharif Jowar,117635.0,172747.0,1468.5,Neutral,0
+2008,Beed,Pigeonpea,62549.0,70736.7,1130.9,Neutral,0
+2008,Beed,Maize,23389.0,79457.1,3397.2,Neutral,0
+2008,Jalna,Soybean,129026.0,227189.0,1760.8,Neutral,0
+2008,Jalna,Cotton,96012.0,54496.4,567.6,Neutral,0
+2008,Jalna,Bajra,119474.0,143225.4,1198.8,Neutral,0
+2008,Jalna,Kharif Jowar,49261.0,71231.4,1446.0,Neutral,0
+2008,Jalna,Pigeonpea,38536.0,45356.9,1177.0,Neutral,0
+2008,Jalna,Maize,38550.0,132249.6,3430.6,Neutral,0
+2009,Ahmednagar,Soybean,190760.0,231353.7,1212.8,Strong El Niño,0
+2009,Ahmednagar,Cotton,147539.0,61036.9,413.7,Strong El Niño,0
+2009,Ahmednagar,Bajra,59174.0,34173.0,577.5,Strong El Niño,0
+2009,Ahmednagar,Kharif Jowar,77118.0,74141.2,961.4,Strong El Niño,0
+2009,Ahmednagar,Pigeonpea,28777.0,20339.6,706.8,Strong El Niño,0
+2009,Ahmednagar,Maize,31987.0,67383.8,2106.6,Strong El Niño,0
+2009,Solapur,Soybean,213853.0,214580.1,1003.4,Strong El Niño,0
+2009,Solapur,Cotton,219357.0,94674.5,431.6,Strong El Niño,0
+2009,Solapur,Bajra,107233.0,89829.1,837.7,Strong El Niño,0
+2009,Solapur,Kharif Jowar,107348.0,86329.3,804.2,Strong El Niño,0
+2009,Solapur,Pigeonpea,28460.0,17756.2,623.9,Strong El Niño,0
+2009,Solapur,Maize,72470.0,149462.1,2062.4,Strong El Niño,0
+2009,Pune,Soybean,132518.0,157590.4,1189.2,Strong El Niño,0
+2009,Pune,Cotton,194050.0,63900.7,329.3,Strong El Niño,0
+2009,Pune,Bajra,119013.0,88510.0,743.7,Strong El Niño,0
+2009,Pune,Kharif Jowar,88669.0,84519.3,953.2,Strong El Niño,0
+2009,Pune,Pigeonpea,66877.0,40855.2,610.9,Strong El Niño,0
+2009,Pune,Maize,53727.0,96192.8,1790.4,Strong El Niño,0
+2009,Jalgaon,Soybean,97827.0,112530.4,1150.3,Strong El Niño,0
+2009,Jalgaon,Cotton,89961.0,24433.4,271.6,Strong El Niño,0
+2009,Jalgaon,Bajra,80846.0,57222.8,707.8,Strong El Niño,0
+2009,Jalgaon,Kharif Jowar,96940.0,95204.8,982.1,Strong El Niño,0
+2009,Jalgaon,Pigeonpea,46664.0,35082.0,751.8,Strong El Niño,0
+2009,Jalgaon,Maize,56261.0,113602.2,2019.2,Strong El Niño,0
+2009,Chhatrapati Sambhajinagar,Soybean,172893.0,163349.3,944.8,Strong El Niño,0
+2009,Chhatrapati Sambhajinagar,Cotton,147574.0,52772.5,357.6,Strong El Niño,0
+2009,Chhatrapati Sambhajinagar,Bajra,104792.0,68932.2,657.8,Strong El Niño,0
+2009,Chhatrapati Sambhajinagar,Kharif Jowar,90538.0,72013.9,795.4,Strong El Niño,0
+2009,Chhatrapati Sambhajinagar,Pigeonpea,36749.0,22854.2,621.9,Strong El Niño,0
+2009,Chhatrapati Sambhajinagar,Maize,26894.0,51558.5,1917.1,Strong El Niño,0
+2009,Beed,Soybean,164699.0,155755.8,945.7,Strong El Niño,0
+2009,Beed,Cotton,111307.0,39024.2,350.6,Strong El Niño,0
+2009,Beed,Bajra,103991.0,79896.3,768.3,Strong El Niño,0
+2009,Beed,Kharif Jowar,89458.0,83401.7,932.3,Strong El Niño,0
+2009,Beed,Pigeonpea,47731.0,30576.5,640.6,Strong El Niño,0
+2009,Beed,Maize,44802.0,93255.4,2081.5,Strong El Niño,0
+2009,Jalna,Soybean,158300.0,161101.9,1017.7,Strong El Niño,0
+2009,Jalna,Cotton,103982.0,33482.2,322.0,Strong El Niño,0
+2009,Jalna,Bajra,60068.0,40215.5,669.5,Strong El Niño,0
+2009,Jalna,Kharif Jowar,120763.0,114447.1,947.7,Strong El Niño,0
+2009,Jalna,Pigeonpea,52083.0,36874.8,708.0,Strong El Niño,0
+2009,Jalna,Maize,53023.0,99709.8,1880.5,Strong El Niño,0
+2010,Ahmednagar,Soybean,169951.0,299538.6,1762.5,La Niña,0
+2010,Ahmednagar,Cotton,142313.0,72892.7,512.2,La Niña,0
+2010,Ahmednagar,Bajra,101252.0,131020.1,1294.0,La Niña,0
+2010,Ahmednagar,Kharif Jowar,65490.0,96067.3,1466.9,La Niña,0
+2010,Ahmednagar,Pigeonpea,62960.0,76477.5,1214.7,La Niña,0
+2010,Ahmednagar,Maize,29777.0,105482.0,3542.4,La Niña,0
+2010,Solapur,Soybean,110073.0,190426.3,1730.0,La Niña,0
+2010,Solapur,Cotton,119752.0,60043.7,501.4,La Niña,0
+2010,Solapur,Bajra,112160.0,146021.1,1301.9,La Niña,0
+2010,Solapur,Kharif Jowar,57558.0,86331.2,1499.9,La Niña,0
+2010,Solapur,Pigeonpea,47900.0,55027.5,1148.8,La Niña,0
+2010,Solapur,Maize,71428.0,248612.3,3480.6,La Niña,0
+2010,Pune,Soybean,188876.0,344887.6,1826.0,La Niña,0
+2010,Pune,Cotton,167161.0,98374.2,588.5,La Niña,0
+2010,Pune,Bajra,88574.0,114039.0,1287.5,La Niña,0
+2010,Pune,Kharif Jowar,59954.0,88348.2,1473.6,La Niña,0
+2010,Pune,Pigeonpea,27648.0,29583.4,1070.0,La Niña,0
+2010,Pune,Maize,66022.0,230047.1,3484.4,La Niña,0
+2010,Jalgaon,Soybean,170798.0,312338.3,1828.7,La Niña,0
+2010,Jalgaon,Cotton,125744.0,72252.5,574.6,La Niña,0
+2010,Jalgaon,Bajra,85908.0,110787.0,1289.6,La Niña,0
+2010,Jalgaon,Kharif Jowar,100051.0,145594.2,1455.2,La Niña,0
+2010,Jalgaon,Pigeonpea,64494.0,75335.4,1168.1,La Niña,0
+2010,Jalgaon,Maize,65567.0,224822.7,3428.9,La Niña,0
+2010,Chhatrapati Sambhajinagar,Soybean,158427.0,289509.5,1827.4,La Niña,0
+2010,Chhatrapati Sambhajinagar,Cotton,142264.0,87392.8,614.3,La Niña,0
+2010,Chhatrapati Sambhajinagar,Bajra,86499.0,108841.7,1258.3,La Niña,0
+2010,Chhatrapati Sambhajinagar,Kharif Jowar,54106.0,76835.9,1420.1,La Niña,0
+2010,Chhatrapati Sambhajinagar,Pigeonpea,60591.0,67383.3,1112.1,La Niña,0
+2010,Chhatrapati Sambhajinagar,Maize,41236.0,143410.6,3477.8,La Niña,0
+2010,Beed,Soybean,118938.0,212411.4,1785.9,La Niña,0
+2010,Beed,Cotton,116674.0,66259.2,567.9,La Niña,0
+2010,Beed,Bajra,101519.0,126066.3,1241.8,La Niña,0
+2010,Beed,Kharif Jowar,80722.0,123714.5,1532.6,La Niña,0
+2010,Beed,Pigeonpea,60382.0,66160.6,1095.7,La Niña,0
+2010,Beed,Maize,45105.0,154362.8,3422.3,La Niña,0
+2010,Jalna,Soybean,215567.0,385218.2,1787.0,La Niña,0
+2010,Jalna,Cotton,173566.0,92024.7,530.2,La Niña,0
+2010,Jalna,Bajra,116788.0,150014.2,1284.5,La Niña,0
+2010,Jalna,Kharif Jowar,69182.0,100639.1,1454.7,La Niña,0
+2010,Jalna,Pigeonpea,69165.0,75970.8,1098.4,La Niña,0
+2010,Jalna,Maize,36706.0,126749.5,3453.1,La Niña,0
+2011,Ahmednagar,Soybean,91468.0,170112.2,1859.8,La Niña,0
+2011,Ahmednagar,Cotton,155241.0,93315.4,601.1,La Niña,0
+2011,Ahmednagar,Bajra,77238.0,92144.9,1193.0,La Niña,0
+2011,Ahmednagar,Kharif Jowar,66305.0,99026.5,1493.5,La Niña,0
+2011,Ahmednagar,Pigeonpea,32146.0,37469.4,1165.6,La Niña,0
+2011,Ahmednagar,Maize,28257.0,99179.2,3509.9,La Niña,0
+2011,Solapur,Soybean,207196.0,362986.7,1751.9,La Niña,0
+2011,Solapur,Cotton,143616.0,81100.0,564.7,La Niña,0
+2011,Solapur,Bajra,120422.0,158102.0,1312.9,La Niña,0
+2011,Solapur,Kharif Jowar,63685.0,94897.0,1490.1,La Niña,0
+2011,Solapur,Pigeonpea,33214.0,37219.6,1120.6,La Niña,0
+2011,Solapur,Maize,75757.0,265838.9,3509.1,La Niña,0
+2011,Pune,Soybean,166009.0,303995.7,1831.2,La Niña,0
+2011,Pune,Cotton,166993.0,104387.3,625.1,La Niña,0
+2011,Pune,Bajra,110291.0,143455.5,1300.7,La Niña,0
+2011,Pune,Kharif Jowar,47905.0,71258.7,1487.5,La Niña,0
+2011,Pune,Pigeonpea,61589.0,68160.5,1106.7,La Niña,0
+2011,Pune,Maize,35065.0,123257.0,3515.1,La Niña,0
+2011,Jalgaon,Soybean,98273.0,177775.9,1809.0,La Niña,0
+2011,Jalgaon,Cotton,116023.0,61875.1,533.3,La Niña,0
+2011,Jalgaon,Bajra,84047.0,112732.2,1341.3,La Niña,0
+2011,Jalgaon,Kharif Jowar,43935.0,62954.5,1432.9,La Niña,0
+2011,Jalgaon,Pigeonpea,55933.0,62315.0,1114.1,La Niña,0
+2011,Jalgaon,Maize,63845.0,222072.1,3478.3,La Niña,0
+2011,Chhatrapati Sambhajinagar,Soybean,124169.0,221443.0,1783.4,La Niña,0
+2011,Chhatrapati Sambhajinagar,Cotton,155813.0,90636.4,581.7,La Niña,0
+2011,Chhatrapati Sambhajinagar,Bajra,70544.0,93040.5,1318.9,La Niña,0
+2011,Chhatrapati Sambhajinagar,Kharif Jowar,62621.0,97707.5,1560.3,La Niña,0
+2011,Chhatrapati Sambhajinagar,Pigeonpea,39680.0,46005.0,1159.4,La Niña,0
+2011,Chhatrapati Sambhajinagar,Maize,59125.0,206180.7,3487.2,La Niña,0
+2011,Beed,Soybean,217637.0,396882.8,1823.6,La Niña,0
+2011,Beed,Cotton,131422.0,71414.7,543.4,La Niña,0
+2011,Beed,Bajra,69198.0,92663.0,1339.1,La Niña,0
+2011,Beed,Kharif Jowar,107424.0,158933.8,1479.5,La Niña,0
+2011,Beed,Pigeonpea,33679.0,38437.8,1141.3,La Niña,0
+2011,Beed,Maize,45079.0,158633.0,3519.0,La Niña,0
+2011,Jalna,Soybean,132213.0,247344.1,1870.8,La Niña,0
+2011,Jalna,Cotton,210871.0,121440.6,575.9,La Niña,0
+2011,Jalna,Bajra,98041.0,128472.9,1310.4,La Niña,0
+2011,Jalna,Kharif Jowar,111528.0,160622.6,1440.2,La Niña,0
+2011,Jalna,Pigeonpea,38060.0,41485.4,1090.0,La Niña,0
+2011,Jalna,Maize,52065.0,182722.1,3509.5,La Niña,0
+2012,Ahmednagar,Soybean,103197.0,169542.4,1642.9,Neutral,0
+2012,Ahmednagar,Cotton,96229.0,50366.3,523.4,Neutral,0
+2012,Ahmednagar,Bajra,105133.0,127915.3,1216.7,Neutral,0
+2012,Ahmednagar,Kharif Jowar,54539.0,76567.3,1403.9,Neutral,0
+2012,Ahmednagar,Pigeonpea,71337.0,77579.0,1087.5,Neutral,0
+2012,Ahmednagar,Maize,30794.0,102787.3,3337.9,Neutral,0
+2012,Solapur,Soybean,178234.0,307970.5,1727.9,Neutral,0
+2012,Solapur,Cotton,217227.0,111480.9,513.2,Neutral,0
+2012,Solapur,Bajra,50340.0,60453.3,1200.9,Neutral,0
+2012,Solapur,Kharif Jowar,127056.0,172402.3,1356.9,Neutral,0
+2012,Solapur,Pigeonpea,37342.0,37909.6,1015.2,Neutral,0
+2012,Solapur,Maize,36309.0,117092.9,3224.9,Neutral,0
+2012,Pune,Soybean,148201.0,245539.4,1656.8,Neutral,0
+2012,Pune,Cotton,99028.0,51227.2,517.3,Neutral,0
+2012,Pune,Bajra,129862.0,156379.8,1204.2,Neutral,0
+2012,Pune,Kharif Jowar,86088.0,121978.1,1416.9,Neutral,0
+2012,Pune,Pigeonpea,68671.0,70099.4,1020.8,Neutral,0
+2012,Pune,Maize,36042.0,114815.4,3185.6,Neutral,0
+2012,Jalgaon,Soybean,110980.0,182329.0,1642.9,Neutral,0
+2012,Jalgaon,Cotton,105227.0,58958.7,560.3,Neutral,0
+2012,Jalgaon,Bajra,73109.0,87869.7,1201.9,Neutral,0
+2012,Jalgaon,Kharif Jowar,130884.0,183211.4,1399.8,Neutral,0
+2012,Jalgaon,Pigeonpea,38297.0,38239.6,998.5,Neutral,0
+2012,Jalgaon,Maize,58608.0,187598.3,3200.9,Neutral,0
+2012,Chhatrapati Sambhajinagar,Soybean,93618.0,159721.7,1706.1,Neutral,0
+2012,Chhatrapati Sambhajinagar,Cotton,179268.0,92448.5,515.7,Neutral,0
+2012,Chhatrapati Sambhajinagar,Bajra,65571.0,76180.4,1161.8,Neutral,0
+2012,Chhatrapati Sambhajinagar,Kharif Jowar,51213.0,70233.5,1371.4,Neutral,0
+2012,Chhatrapati Sambhajinagar,Pigeonpea,29892.0,30821.6,1031.1,Neutral,0
+2012,Chhatrapati Sambhajinagar,Maize,36994.0,122335.5,3306.9,Neutral,0
+2012,Beed,Soybean,92761.0,159984.9,1724.7,Neutral,0
+2012,Beed,Cotton,186454.0,97105.2,520.8,Neutral,0
+2012,Beed,Bajra,65442.0,79891.6,1220.8,Neutral,0
+2012,Beed,Kharif Jowar,109494.0,151901.0,1387.3,Neutral,0
+2012,Beed,Pigeonpea,45086.0,47930.9,1063.1,Neutral,0
+2012,Beed,Maize,29064.0,95652.5,3291.1,Neutral,0
+2012,Jalna,Soybean,102715.0,170999.9,1664.8,Neutral,0
+2012,Jalna,Cotton,136888.0,71729.3,524.0,Neutral,0
+2012,Jalna,Bajra,83280.0,105324.2,1264.7,Neutral,0
+2012,Jalna,Kharif Jowar,89415.0,129025.8,1443.0,Neutral,0
+2012,Jalna,Pigeonpea,45882.0,48703.7,1061.5,Neutral,0
+2012,Jalna,Maize,53030.0,174208.9,3285.1,Neutral,0
+2013,Ahmednagar,Soybean,87547.0,166278.0,1899.3,Neutral,0
+2013,Ahmednagar,Cotton,201019.0,105635.5,525.5,Neutral,0
+2013,Ahmednagar,Bajra,65832.0,89755.3,1363.4,Neutral,0
+2013,Ahmednagar,Kharif Jowar,97928.0,150583.9,1537.7,Neutral,0
+2013,Ahmednagar,Pigeonpea,67469.0,76530.1,1134.3,Neutral,0
+2013,Ahmednagar,Maize,42101.0,150557.4,3576.1,Neutral,0
+2013,Solapur,Soybean,113540.0,215317.3,1896.4,Neutral,0
+2013,Solapur,Cotton,216980.0,109900.4,506.5,Neutral,0
+2013,Solapur,Bajra,103723.0,140430.6,1353.9,Neutral,0
+2013,Solapur,Kharif Jowar,94002.0,138173.5,1469.9,Neutral,0
+2013,Solapur,Pigeonpea,60152.0,74438.1,1237.5,Neutral,0
+2013,Solapur,Maize,51590.0,182200.4,3531.7,Neutral,0
+2013,Pune,Soybean,106548.0,194876.3,1829.0,Neutral,0
+2013,Pune,Cotton,81674.0,42053.9,514.9,Neutral,0
+2013,Pune,Bajra,107226.0,139501.0,1301.0,Neutral,0
+2013,Pune,Kharif Jowar,63901.0,98944.3,1548.4,Neutral,0
+2013,Pune,Pigeonpea,44443.0,48798.4,1098.0,Neutral,0
+2013,Pune,Maize,45098.0,159696.5,3541.1,Neutral,0
+2013,Jalgaon,Soybean,205332.0,368714.7,1795.7,Neutral,0
+2013,Jalgaon,Cotton,192260.0,112741.3,586.4,Neutral,0
+2013,Jalgaon,Bajra,72382.0,95059.3,1313.3,Neutral,0
+2013,Jalgaon,Kharif Jowar,83975.0,128129.1,1525.8,Neutral,0
+2013,Jalgaon,Pigeonpea,66786.0,75989.1,1137.8,Neutral,0
+2013,Jalgaon,Maize,65579.0,233985.9,3568.0,Neutral,0
+2013,Chhatrapati Sambhajinagar,Soybean,189978.0,354347.0,1865.2,Neutral,0
+2013,Chhatrapati Sambhajinagar,Cotton,205040.0,119374.3,582.2,Neutral,0
+2013,Chhatrapati Sambhajinagar,Bajra,105786.0,134940.6,1275.6,Neutral,0
+2013,Chhatrapati Sambhajinagar,Kharif Jowar,53841.0,81913.7,1521.4,Neutral,0
+2013,Chhatrapati Sambhajinagar,Pigeonpea,74744.0,88758.5,1187.5,Neutral,0
+2013,Chhatrapati Sambhajinagar,Maize,58879.0,209520.9,3558.5,Neutral,0
+2013,Beed,Soybean,207592.0,381242.7,1836.5,Neutral,0
+2013,Beed,Cotton,89142.0,48974.6,549.4,Neutral,0
+2013,Beed,Bajra,111946.0,147365.7,1316.4,Neutral,0
+2013,Beed,Kharif Jowar,108816.0,163681.0,1504.2,Neutral,0
+2013,Beed,Pigeonpea,45079.0,52070.8,1155.1,Neutral,0
+2013,Beed,Maize,49405.0,177457.8,3591.9,Neutral,0
+2013,Jalna,Soybean,190839.0,364235.3,1908.6,Neutral,0
+2013,Jalna,Cotton,130447.0,75085.3,575.6,Neutral,0
+2013,Jalna,Bajra,86047.0,113952.0,1324.3,Neutral,0
+2013,Jalna,Kharif Jowar,79355.0,119302.3,1503.4,Neutral,0
+2013,Jalna,Pigeonpea,63795.0,72994.2,1144.2,Neutral,0
+2013,Jalna,Maize,41629.0,148798.7,3574.4,Neutral,0
+2014,Ahmednagar,Soybean,192382.0,211697.2,1100.4,Weak El Niño,0
+2014,Ahmednagar,Cotton,137783.0,50263.2,364.8,Weak El Niño,0
+2014,Ahmednagar,Bajra,98679.0,74364.5,753.6,Weak El Niño,0
+2014,Ahmednagar,Kharif Jowar,127198.0,137017.7,1077.2,Weak El Niño,0
+2014,Ahmednagar,Pigeonpea,30960.0,22275.7,719.5,Weak El Niño,0
+2014,Ahmednagar,Maize,45243.0,112532.9,2487.3,Weak El Niño,0
+2014,Solapur,Soybean,178014.0,180648.6,1014.8,Weak El Niño,0
+2014,Solapur,Cotton,152089.0,55071.4,362.1,Weak El Niño,0
+2014,Solapur,Bajra,92757.0,74892.0,807.4,Weak El Niño,0
+2014,Solapur,Kharif Jowar,90384.0,76699.9,848.6,Weak El Niño,0
+2014,Solapur,Pigeonpea,61404.0,41803.8,680.8,Weak El Niño,0
+2014,Solapur,Maize,70395.0,169785.7,2411.9,Weak El Niño,0
+2014,Pune,Soybean,189406.0,202342.4,1068.3,Weak El Niño,0
+2014,Pune,Cotton,181836.0,71443.4,392.9,Weak El Niño,0
+2014,Pune,Bajra,103591.0,82417.0,795.6,Weak El Niño,0
+2014,Pune,Kharif Jowar,67431.0,56426.3,836.8,Weak El Niño,0
+2014,Pune,Pigeonpea,44621.0,35915.4,804.9,Weak El Niño,0
+2014,Pune,Maize,30914.0,60501.8,1957.1,Weak El Niño,0
+2014,Jalgaon,Soybean,138000.0,156906.0,1137.0,Weak El Niño,0
+2014,Jalgaon,Cotton,138872.0,52563.1,378.5,Weak El Niño,0
+2014,Jalgaon,Bajra,102767.0,78997.0,768.7,Weak El Niño,0
+2014,Jalgaon,Kharif Jowar,119400.0,119483.6,1000.7,Weak El Niño,0
+2014,Jalgaon,Pigeonpea,79428.0,52907.0,666.1,Weak El Niño,0
+2014,Jalgaon,Maize,30144.0,66591.1,2209.1,Weak El Niño,0
+2014,Chhatrapati Sambhajinagar,Soybean,133355.0,135021.9,1012.5,Weak El Niño,0
+2014,Chhatrapati Sambhajinagar,Cotton,209770.0,71762.3,342.1,Weak El Niño,0
+2014,Chhatrapati Sambhajinagar,Bajra,110972.0,88344.8,796.1,Weak El Niño,0
+2014,Chhatrapati Sambhajinagar,Kharif Jowar,83782.0,75806.0,904.8,Weak El Niño,0
+2014,Chhatrapati Sambhajinagar,Pigeonpea,34538.0,25589.2,740.9,Weak El Niño,0
+2014,Chhatrapati Sambhajinagar,Maize,57843.0,141738.5,2450.4,Weak El Niño,0
+2014,Beed,Soybean,201260.0,225230.1,1119.1,Weak El Niño,0
+2014,Beed,Cotton,200797.0,83270.5,414.7,Weak El Niño,0
+2014,Beed,Bajra,67464.0,51852.8,768.6,Weak El Niño,0
+2014,Beed,Kharif Jowar,83631.0,91024.0,1088.4,Weak El Niño,0
+2014,Beed,Pigeonpea,51593.0,37492.6,726.7,Weak El Niño,0
+2014,Beed,Maize,33656.0,67588.0,2008.2,Weak El Niño,0
+2014,Jalna,Soybean,202002.0,221798.2,1098.0,Weak El Niño,0
+2014,Jalna,Cotton,153717.0,62270.8,405.1,Weak El Niño,0
+2014,Jalna,Bajra,126834.0,94047.4,741.5,Weak El Niño,0
+2014,Jalna,Kharif Jowar,120737.0,108482.2,898.5,Weak El Niño,0
+2014,Jalna,Pigeonpea,43502.0,33705.3,774.8,Weak El Niño,0
+2014,Jalna,Maize,71336.0,162603.3,2279.4,Weak El Niño,0
+2015,Ahmednagar,Soybean,152544.0,149981.3,983.2,Super El Niño,1
+2015,Ahmednagar,Cotton,140783.0,45937.5,326.3,Super El Niño,1
+2015,Ahmednagar,Bajra,45504.0,38974.2,856.5,Super El Niño,1
+2015,Ahmednagar,Kharif Jowar,110379.0,104473.7,946.5,Super El Niño,1
+2015,Ahmednagar,Pigeonpea,32843.0,16605.4,505.6,Super El Niño,1
+2015,Ahmednagar,Maize,45515.0,82109.1,1804.0,Super El Niño,1
+2015,Solapur,Soybean,211497.0,158072.9,747.4,Super El Niño,1
+2015,Solapur,Cotton,164492.0,48146.8,292.7,Super El Niño,1
+2015,Solapur,Bajra,98749.0,85496.9,865.8,Super El Niño,1
+2015,Solapur,Kharif Jowar,99596.0,93002.7,933.8,Super El Niño,1
+2015,Solapur,Pigeonpea,57827.0,33302.6,575.9,Super El Niño,1
+2015,Solapur,Maize,69098.0,114806.3,1661.5,Super El Niño,1
+2015,Pune,Soybean,161670.0,114025.9,705.3,Super El Niño,1
+2015,Pune,Cotton,191418.0,41614.3,217.4,Super El Niño,1
+2015,Pune,Bajra,108778.0,82040.4,754.2,Super El Niño,1
+2015,Pune,Kharif Jowar,103346.0,104730.8,1013.4,Super El Niño,1
+2015,Pune,Pigeonpea,60723.0,45688.0,752.4,Super El Niño,1
+2015,Pune,Maize,52654.0,109330.8,2076.4,Super El Niño,1
+2015,Jalgaon,Soybean,91804.0,75967.8,827.5,Super El Niño,1
+2015,Jalgaon,Cotton,100794.0,37495.4,372.0,Super El Niño,1
+2015,Jalgaon,Bajra,102080.0,68291.5,669.0,Super El Niño,1
+2015,Jalgaon,Kharif Jowar,64497.0,51791.1,803.0,Super El Niño,1
+2015,Jalgaon,Pigeonpea,58801.0,41460.6,705.1,Super El Niño,1
+2015,Jalgaon,Maize,61134.0,130288.8,2131.2,Super El Niño,1
+2015,Chhatrapati Sambhajinagar,Soybean,162446.0,173606.0,1068.7,Super El Niño,1
+2015,Chhatrapati Sambhajinagar,Cotton,164763.0,47583.6,288.8,Super El Niño,1
+2015,Chhatrapati Sambhajinagar,Bajra,115078.0,89438.6,777.2,Super El Niño,1
+2015,Chhatrapati Sambhajinagar,Kharif Jowar,51907.0,45517.2,876.9,Super El Niño,1
+2015,Chhatrapati Sambhajinagar,Pigeonpea,47538.0,31845.7,669.9,Super El Niño,1
+2015,Chhatrapati Sambhajinagar,Maize,43137.0,96087.7,2227.5,Super El Niño,1
+2015,Beed,Soybean,121152.0,108964.1,899.4,Super El Niño,1
+2015,Beed,Cotton,138392.0,55951.9,404.3,Super El Niño,1
+2015,Beed,Bajra,81068.0,72191.1,890.5,Super El Niño,1
+2015,Beed,Kharif Jowar,130508.0,107825.7,826.2,Super El Niño,1
+2015,Beed,Pigeonpea,47260.0,34273.0,725.2,Super El Niño,1
+2015,Beed,Maize,69202.0,156168.2,2256.7,Super El Niño,1
+2015,Jalna,Soybean,181703.0,168783.9,928.9,Super El Niño,1
+2015,Jalna,Cotton,167445.0,53264.3,318.1,Super El Niño,1
+2015,Jalna,Bajra,75809.0,62656.1,826.5,Super El Niño,1
+2015,Jalna,Kharif Jowar,54067.0,48433.2,895.8,Super El Niño,1
+2015,Jalna,Pigeonpea,50172.0,31126.7,620.4,Super El Niño,1
+2015,Jalna,Maize,69302.0,139193.1,2008.5,Super El Niño,1
+2016,Ahmednagar,Soybean,139109.0,267047.5,1919.7,Neutral,0
+2016,Ahmednagar,Cotton,216766.0,120955.4,558.0,Neutral,0
+2016,Ahmednagar,Bajra,52607.0,70819.5,1346.2,Neutral,0
+2016,Ahmednagar,Kharif Jowar,132782.0,204975.6,1543.7,Neutral,0
+2016,Ahmednagar,Pigeonpea,26769.0,30655.9,1145.2,Neutral,0
+2016,Ahmednagar,Maize,48963.0,181177.8,3700.3,Neutral,0
+2016,Solapur,Soybean,178635.0,334690.5,1873.6,Neutral,0
+2016,Solapur,Cotton,110403.0,60246.9,545.7,Neutral,0
+2016,Solapur,Bajra,113862.0,157573.6,1383.9,Neutral,0
+2016,Solapur,Kharif Jowar,70701.0,108830.0,1539.3,Neutral,0
+2016,Solapur,Pigeonpea,57726.0,66644.7,1154.5,Neutral,0
+2016,Solapur,Maize,72190.0,263024.3,3643.5,Neutral,0
+2016,Pune,Soybean,191835.0,360669.0,1880.1,Neutral,0
+2016,Pune,Cotton,215279.0,121632.6,565.0,Neutral,0
+2016,Pune,Bajra,42578.0,57097.1,1341.0,Neutral,0
+2016,Pune,Kharif Jowar,58610.0,90060.1,1536.6,Neutral,0
+2016,Pune,Pigeonpea,34701.0,44646.3,1286.6,Neutral,0
+2016,Pune,Maize,30451.0,109462.2,3594.7,Neutral,0
+2016,Jalgaon,Soybean,141399.0,267215.8,1889.8,Neutral,0
+2016,Jalgaon,Cotton,179647.0,101877.8,567.1,Neutral,0
+2016,Jalgaon,Bajra,79342.0,106286.5,1339.6,Neutral,0
+2016,Jalgaon,Kharif Jowar,106831.0,164071.0,1535.8,Neutral,0
+2016,Jalgaon,Pigeonpea,25967.0,31864.1,1227.1,Neutral,0
+2016,Jalgaon,Maize,56847.0,207610.9,3652.1,Neutral,0
+2016,Chhatrapati Sambhajinagar,Soybean,115948.0,210677.5,1817.0,Neutral,0
+2016,Chhatrapati Sambhajinagar,Cotton,169839.0,91254.5,537.3,Neutral,0
+2016,Chhatrapati Sambhajinagar,Bajra,84915.0,113412.5,1335.6,Neutral,0
+2016,Chhatrapati Sambhajinagar,Kharif Jowar,76186.0,119612.0,1570.0,Neutral,0
+2016,Chhatrapati Sambhajinagar,Pigeonpea,63899.0,76646.9,1199.5,Neutral,0
+2016,Chhatrapati Sambhajinagar,Maize,75613.0,280448.6,3709.0,Neutral,0
+2016,Beed,Soybean,205485.0,394099.7,1917.9,Neutral,0
+2016,Beed,Cotton,176300.0,99256.9,563.0,Neutral,0
+2016,Beed,Bajra,103707.0,136343.6,1314.7,Neutral,0
+2016,Beed,Kharif Jowar,100488.0,163031.7,1622.4,Neutral,0
+2016,Beed,Pigeonpea,32064.0,38810.3,1210.4,Neutral,0
+2016,Beed,Maize,38966.0,141762.2,3638.1,Neutral,0
+2016,Jalna,Soybean,121103.0,228799.9,1889.3,Neutral,0
+2016,Jalna,Cotton,117313.0,73567.0,627.1,Neutral,0
+2016,Jalna,Bajra,50001.0,66811.3,1336.2,Neutral,0
+2016,Jalna,Kharif Jowar,83810.0,130785.5,1560.5,Neutral,0
+2016,Jalna,Pigeonpea,31994.0,36636.3,1145.1,Neutral,0
+2016,Jalna,Maize,57028.0,211265.9,3704.6,Neutral,0
+2017,Ahmednagar,Soybean,206576.0,397101.0,1922.3,La Niña,0
+2017,Ahmednagar,Cotton,183203.0,100963.2,551.1,La Niña,0
+2017,Ahmednagar,Bajra,80012.0,113729.1,1421.4,La Niña,0
+2017,Ahmednagar,Kharif Jowar,55417.0,83940.1,1514.7,La Niña,0
+2017,Ahmednagar,Pigeonpea,43325.0,50755.2,1171.5,La Niña,0
+2017,Ahmednagar,Maize,32397.0,119114.0,3676.7,La Niña,0
+2017,Solapur,Soybean,125111.0,239162.2,1911.6,La Niña,0
+2017,Solapur,Cotton,174395.0,106642.5,611.5,La Niña,0
+2017,Solapur,Bajra,80139.0,106176.2,1324.9,La Niña,0
+2017,Solapur,Kharif Jowar,120762.0,180684.1,1496.2,La Niña,0
+2017,Solapur,Pigeonpea,59214.0,72981.3,1232.5,La Niña,0
+2017,Solapur,Maize,28860.0,106660.8,3695.8,La Niña,0
+2017,Pune,Soybean,205048.0,402263.2,1961.8,La Niña,0
+2017,Pune,Cotton,166339.0,107571.4,646.7,La Niña,0
+2017,Pune,Bajra,70168.0,98031.7,1397.1,La Niña,0
+2017,Pune,Kharif Jowar,46710.0,73657.0,1576.9,La Niña,0
+2017,Pune,Pigeonpea,64075.0,77255.2,1205.7,La Niña,0
+2017,Pune,Maize,59917.0,223214.8,3725.4,La Niña,0
+2017,Jalgaon,Soybean,92130.0,179616.6,1949.6,La Niña,0
+2017,Jalgaon,Cotton,138718.0,76669.4,552.7,La Niña,0
+2017,Jalgaon,Bajra,119248.0,162165.4,1359.9,La Niña,0
+2017,Jalgaon,Kharif Jowar,113379.0,171825.9,1515.5,La Niña,0
+2017,Jalgaon,Pigeonpea,49636.0,60426.9,1217.4,La Niña,0
+2017,Jalgaon,Maize,45804.0,169406.1,3698.5,La Niña,0
+2017,Chhatrapati Sambhajinagar,Soybean,189534.0,356627.2,1881.6,La Niña,0
+2017,Chhatrapati Sambhajinagar,Cotton,207591.0,121980.5,587.6,La Niña,0
+2017,Chhatrapati Sambhajinagar,Bajra,50466.0,67584.1,1339.2,La Niña,0
+2017,Chhatrapati Sambhajinagar,Kharif Jowar,73871.0,120424.5,1630.2,La Niña,0
+2017,Chhatrapati Sambhajinagar,Pigeonpea,63051.0,76909.6,1219.8,La Niña,0
+2017,Chhatrapati Sambhajinagar,Maize,43129.0,158266.2,3669.6,La Niña,0
+2017,Beed,Soybean,150982.0,295275.5,1955.7,La Niña,0
+2017,Beed,Cotton,196137.0,111955.0,570.8,La Niña,0
+2017,Beed,Bajra,89079.0,118412.7,1329.3,La Niña,0
+2017,Beed,Kharif Jowar,107302.0,168582.2,1571.1,La Niña,0
+2017,Beed,Pigeonpea,62259.0,76566.1,1229.8,La Niña,0
+2017,Beed,Maize,56754.0,209779.8,3696.3,La Niña,0
+2017,Jalna,Soybean,134655.0,258631.9,1920.7,La Niña,0
+2017,Jalna,Cotton,191011.0,118923.4,622.6,La Niña,0
+2017,Jalna,Bajra,74884.0,102388.9,1367.3,La Niña,0
+2017,Jalna,Kharif Jowar,76142.0,119702.8,1572.1,La Niña,0
+2017,Jalna,Pigeonpea,78692.0,94296.6,1198.3,La Niña,0
+2017,Jalna,Maize,25435.0,94572.4,3718.2,La Niña,0
+2018,Ahmednagar,Soybean,110026.0,146400.6,1330.6,Weak El Niño,0
+2018,Ahmednagar,Cotton,186241.0,56915.2,305.6,Weak El Niño,0
+2018,Ahmednagar,Bajra,89305.0,66603.7,745.8,Weak El Niño,0
+2018,Ahmednagar,Kharif Jowar,135908.0,118566.1,872.4,Weak El Niño,0
+2018,Ahmednagar,Pigeonpea,50795.0,39416.9,776.0,Weak El Niño,0
+2018,Ahmednagar,Maize,41714.0,91837.5,2201.6,Weak El Niño,0
+2018,Solapur,Soybean,196889.0,219669.1,1115.7,Weak El Niño,0
+2018,Solapur,Cotton,222983.0,65780.0,295.0,Weak El Niño,0
+2018,Solapur,Bajra,69838.0,53300.4,763.2,Weak El Niño,0
+2018,Solapur,Kharif Jowar,86816.0,70164.7,808.2,Weak El Niño,0
+2018,Solapur,Pigeonpea,34514.0,27942.5,809.6,Weak El Niño,0
+2018,Solapur,Maize,45691.0,116863.9,2557.7,Weak El Niño,0
+2018,Pune,Soybean,195631.0,227440.6,1162.6,Weak El Niño,0
+2018,Pune,Cotton,103340.0,42844.8,414.6,Weak El Niño,0
+2018,Pune,Bajra,79369.0,66900.1,842.9,Weak El Niño,0
+2018,Pune,Kharif Jowar,104967.0,91121.9,868.1,Weak El Niño,0
+2018,Pune,Pigeonpea,27200.0,21977.6,808.0,Weak El Niño,0
+2018,Pune,Maize,27944.0,55334.7,1980.2,Weak El Niño,0
+2018,Jalgaon,Soybean,150185.0,174439.9,1161.5,Weak El Niño,0
+2018,Jalgaon,Cotton,196689.0,85874.4,436.6,Weak El Niño,0
+2018,Jalgaon,Bajra,81343.0,60104.3,738.9,Weak El Niño,0
+2018,Jalgaon,Kharif Jowar,96762.0,93839.8,969.8,Weak El Niño,0
+2018,Jalgaon,Pigeonpea,62979.0,49633.7,788.1,Weak El Niño,0
+2018,Jalgaon,Maize,44722.0,105749.6,2364.6,Weak El Niño,0
+2018,Chhatrapati Sambhajinagar,Soybean,174306.0,224436.4,1287.6,Weak El Niño,0
+2018,Chhatrapati Sambhajinagar,Cotton,116250.0,34131.0,293.6,Weak El Niño,0
+2018,Chhatrapati Sambhajinagar,Bajra,99561.0,75795.8,761.3,Weak El Niño,0
+2018,Chhatrapati Sambhajinagar,Kharif Jowar,84123.0,71571.8,850.8,Weak El Niño,0
+2018,Chhatrapati Sambhajinagar,Pigeonpea,73621.0,46425.4,630.6,Weak El Niño,0
+2018,Chhatrapati Sambhajinagar,Maize,32146.0,74260.5,2310.1,Weak El Niño,0
+2018,Beed,Soybean,145308.0,153387.1,1055.6,Weak El Niño,0
+2018,Beed,Cotton,218765.0,90349.9,413.0,Weak El Niño,0
+2018,Beed,Bajra,53254.0,46442.8,872.1,Weak El Niño,0
+2018,Beed,Kharif Jowar,121104.0,115448.4,953.3,Weak El Niño,0
+2018,Beed,Pigeonpea,73401.0,56063.7,763.8,Weak El Niño,0
+2018,Beed,Maize,25641.0,56905.1,2219.3,Weak El Niño,0
+2018,Jalna,Soybean,112397.0,147712.1,1314.2,Weak El Niño,0
+2018,Jalna,Cotton,193638.0,78636.4,406.1,Weak El Niño,0
+2018,Jalna,Bajra,92373.0,84188.8,911.4,Weak El Niño,0
+2018,Jalna,Kharif Jowar,82354.0,66887.9,812.2,Weak El Niño,0
+2018,Jalna,Pigeonpea,49454.0,39281.3,794.3,Weak El Niño,0
+2018,Jalna,Maize,72850.0,157640.1,2163.9,Weak El Niño,0
+2019,Ahmednagar,Soybean,200364.0,354784.5,1770.7,Weak El Niño,0
+2019,Ahmednagar,Cotton,208490.0,119464.8,573.0,Weak El Niño,0
+2019,Ahmednagar,Bajra,100992.0,129471.7,1282.0,Weak El Niño,0
+2019,Ahmednagar,Kharif Jowar,118323.0,170763.8,1443.2,Weak El Niño,0
+2019,Ahmednagar,Pigeonpea,51819.0,55772.8,1076.3,Weak El Niño,0
+2019,Ahmednagar,Maize,53922.0,181091.6,3358.4,Weak El Niño,0
+2019,Solapur,Soybean,166735.0,297555.3,1784.6,Weak El Niño,0
+2019,Solapur,Cotton,198304.0,101492.0,511.8,Weak El Niño,0
+2019,Solapur,Bajra,106195.0,144361.5,1359.4,Weak El Niño,0
+2019,Solapur,Kharif Jowar,75637.0,116057.4,1534.4,Weak El Niño,0
+2019,Solapur,Pigeonpea,56000.0,64640.8,1154.3,Weak El Niño,0
+2019,Solapur,Maize,62055.0,213276.8,3436.9,Weak El Niño,0
+2019,Pune,Soybean,88789.0,155780.3,1754.5,Weak El Niño,0
+2019,Pune,Cotton,149606.0,83495.1,558.1,Weak El Niño,0
+2019,Pune,Bajra,49315.0,66481.6,1348.1,Weak El Niño,0
+2019,Pune,Kharif Jowar,61752.0,95221.6,1542.0,Weak El Niño,0
+2019,Pune,Pigeonpea,50518.0,56423.6,1116.9,Weak El Niño,0
+2019,Pune,Maize,54017.0,187557.8,3472.2,Weak El Niño,0
+2019,Jalgaon,Soybean,90046.0,161155.3,1789.7,Weak El Niño,0
+2019,Jalgaon,Cotton,143224.0,76653.5,535.2,Weak El Niño,0
+2019,Jalgaon,Bajra,121763.0,159570.4,1310.5,Weak El Niño,0
+2019,Jalgaon,Kharif Jowar,87243.0,133865.7,1534.4,Weak El Niño,0
+2019,Jalgaon,Pigeonpea,41779.0,49575.0,1186.6,Weak El Niño,0
+2019,Jalgaon,Maize,66088.0,233422.8,3532.0,Weak El Niño,0
+2019,Chhatrapati Sambhajinagar,Soybean,91133.0,163465.3,1793.7,Weak El Niño,0
+2019,Chhatrapati Sambhajinagar,Cotton,132601.0,78539.6,592.3,Weak El Niño,0
+2019,Chhatrapati Sambhajinagar,Bajra,123041.0,150897.5,1226.4,Weak El Niño,0
+2019,Chhatrapati Sambhajinagar,Kharif Jowar,49429.0,74711.9,1511.5,Weak El Niño,0
+2019,Chhatrapati Sambhajinagar,Pigeonpea,30696.0,33618.3,1095.2,Weak El Niño,0
+2019,Chhatrapati Sambhajinagar,Maize,37191.0,130730.1,3515.1,Weak El Niño,0
+2019,Beed,Soybean,170747.0,295187.4,1728.8,Weak El Niño,0
+2019,Beed,Cotton,99914.0,55792.0,558.4,Weak El Niño,0
+2019,Beed,Bajra,121294.0,158543.4,1307.1,Weak El Niño,0
+2019,Beed,Kharif Jowar,95238.0,143399.9,1505.7,Weak El Niño,0
+2019,Beed,Pigeonpea,36636.0,41417.0,1130.5,Weak El Niño,0
+2019,Beed,Maize,68746.0,232292.7,3379.0,Weak El Niño,0
+2019,Jalna,Soybean,177675.0,320650.1,1804.7,Weak El Niño,0
+2019,Jalna,Cotton,105654.0,58056.9,549.5,Weak El Niño,0
+2019,Jalna,Bajra,107929.0,147690.0,1368.4,Weak El Niño,0
+2019,Jalna,Kharif Jowar,65911.0,99255.4,1505.9,Weak El Niño,0
+2019,Jalna,Pigeonpea,74958.0,84904.9,1132.7,Weak El Niño,0
+2019,Jalna,Maize,66860.0,233635.6,3494.4,Weak El Niño,0
+2020,Ahmednagar,Soybean,92006.0,179016.1,1945.7,La Niña,0
+2020,Ahmednagar,Cotton,111356.0,67448.3,605.7,La Niña,0
+2020,Ahmednagar,Bajra,69644.0,96930.5,1391.8,La Niña,0
+2020,Ahmednagar,Kharif Jowar,122171.0,197660.5,1617.9,La Niña,0
+2020,Ahmednagar,Pigeonpea,40537.0,52329.2,1290.9,La Niña,0
+2020,Ahmednagar,Maize,46020.0,173003.0,3759.3,La Niña,0
+2020,Solapur,Soybean,118037.0,228743.9,1937.9,La Niña,0
+2020,Solapur,Cotton,181938.0,109090.0,599.6,La Niña,0
+2020,Solapur,Bajra,80375.0,108265.1,1347.0,La Niña,0
+2020,Solapur,Kharif Jowar,44951.0,72330.7,1609.1,La Niña,0
+2020,Solapur,Pigeonpea,56326.0,71714.3,1273.2,La Niña,0
+2020,Solapur,Maize,55860.0,211458.0,3785.5,La Niña,0
+2020,Pune,Soybean,200246.0,405838.6,2026.7,La Niña,0
+2020,Pune,Cotton,152336.0,94813.9,622.4,La Niña,0
+2020,Pune,Bajra,100370.0,141341.0,1408.2,La Niña,0
+2020,Pune,Kharif Jowar,54061.0,89633.1,1658.0,La Niña,0
+2020,Pune,Pigeonpea,43217.0,54034.2,1250.3,La Niña,0
+2020,Pune,Maize,66693.0,252639.8,3788.1,La Niña,0
+2020,Jalgaon,Soybean,120314.0,235538.7,1957.7,La Niña,0
+2020,Jalgaon,Cotton,190961.0,115894.2,606.9,La Niña,0
+2020,Jalgaon,Bajra,56116.0,78775.6,1403.8,La Niña,0
+2020,Jalgaon,Kharif Jowar,50758.0,84613.6,1667.0,La Niña,0
+2020,Jalgaon,Pigeonpea,69609.0,85890.5,1233.9,La Niña,0
+2020,Jalgaon,Maize,39664.0,150405.9,3792.0,La Niña,0
+2020,Chhatrapati Sambhajinagar,Soybean,218009.0,429608.5,1970.6,La Niña,0
+2020,Chhatrapati Sambhajinagar,Cotton,103947.0,65902.4,634.0,La Niña,0
+2020,Chhatrapati Sambhajinagar,Bajra,58312.0,80861.3,1386.7,La Niña,0
+2020,Chhatrapati Sambhajinagar,Kharif Jowar,87614.0,141803.3,1618.5,La Niña,0
+2020,Chhatrapati Sambhajinagar,Pigeonpea,33772.0,40175.2,1189.6,La Niña,0
+2020,Chhatrapati Sambhajinagar,Maize,62085.0,236699.1,3812.5,La Niña,0
+2020,Beed,Soybean,144559.0,282771.9,1956.1,La Niña,0
+2020,Beed,Cotton,202795.0,129139.9,636.8,La Niña,0
+2020,Beed,Bajra,87728.0,125328.2,1428.6,La Niña,0
+2020,Beed,Kharif Jowar,100092.0,162939.8,1627.9,La Niña,0
+2020,Beed,Pigeonpea,60185.0,75682.6,1257.5,La Niña,0
+2020,Beed,Maize,53477.0,202677.8,3790.0,La Niña,0
+2020,Jalna,Soybean,120527.0,237872.1,1973.6,La Niña,0
+2020,Jalna,Cotton,86064.0,52955.2,615.3,La Niña,0
+2020,Jalna,Bajra,79715.0,112318.4,1409.0,La Niña,0
+2020,Jalna,Kharif Jowar,98772.0,157373.4,1593.3,La Niña,0
+2020,Jalna,Pigeonpea,78453.0,99031.2,1262.3,La Niña,0
+2020,Jalna,Maize,42120.0,158703.9,3767.9,La Niña,0
+2021,Ahmednagar,Soybean,223640.0,444730.5,1988.6,La Niña,0
+2021,Ahmednagar,Cotton,125913.0,73646.5,584.9,La Niña,0
+2021,Ahmednagar,Bajra,62086.0,86212.6,1388.6,La Niña,0
+2021,Ahmednagar,Kharif Jowar,49316.0,80197.7,1626.2,La Niña,0
+2021,Ahmednagar,Pigeonpea,27610.0,34363.4,1244.6,La Niña,0
+2021,Ahmednagar,Maize,45295.0,173217.1,3824.2,La Niña,0
+2021,Solapur,Soybean,196267.0,385174.0,1962.5,La Niña,0
+2021,Solapur,Cotton,128178.0,78624.4,613.4,La Niña,0
+2021,Solapur,Bajra,45544.0,65205.3,1431.7,La Niña,0
+2021,Solapur,Kharif Jowar,92232.0,153169.7,1660.7,La Niña,0
+2021,Solapur,Pigeonpea,50575.0,65418.8,1293.5,La Niña,0
+2021,Solapur,Maize,29859.0,113703.1,3808.0,La Niña,0
+2021,Pune,Soybean,162009.0,315334.3,1946.4,La Niña,0
+2021,Pune,Cotton,213184.0,130767.1,613.4,La Niña,0
+2021,Pune,Bajra,73267.0,100178.0,1367.3,La Niña,0
+2021,Pune,Kharif Jowar,91360.0,144230.0,1578.7,La Niña,0
+2021,Pune,Pigeonpea,69415.0,87678.1,1263.1,La Niña,0
+2021,Pune,Maize,51780.0,199798.3,3858.6,La Niña,0
+2021,Jalgaon,Soybean,149670.0,293383.1,1960.2,La Niña,0
+2021,Jalgaon,Cotton,206529.0,128502.3,622.2,La Niña,0
+2021,Jalgaon,Bajra,50528.0,67055.7,1327.1,La Niña,0
+2021,Jalgaon,Kharif Jowar,82596.0,133623.8,1617.8,La Niña,0
+2021,Jalgaon,Pigeonpea,54142.0,69599.5,1285.5,La Niña,0
+2021,Jalgaon,Maize,43275.0,166370.7,3844.5,La Niña,0
+2021,Chhatrapati Sambhajinagar,Soybean,219899.0,440061.9,2001.2,La Niña,0
+2021,Chhatrapati Sambhajinagar,Cotton,94501.0,61850.9,654.5,La Niña,0
+2021,Chhatrapati Sambhajinagar,Bajra,84844.0,115192.7,1357.7,La Niña,0
+2021,Chhatrapati Sambhajinagar,Kharif Jowar,97756.0,155705.8,1592.8,La Niña,0
+2021,Chhatrapati Sambhajinagar,Pigeonpea,47826.0,60208.2,1258.9,La Niña,0
+2021,Chhatrapati Sambhajinagar,Maize,50799.0,193320.7,3805.6,La Niña,0
+2021,Beed,Soybean,189858.0,378330.0,1992.7,La Niña,0
+2021,Beed,Cotton,114173.0,71186.9,623.5,La Niña,0
+2021,Beed,Bajra,46777.0,65586.0,1402.1,La Niña,0
+2021,Beed,Kharif Jowar,99604.0,163559.7,1642.1,La Niña,0
+2021,Beed,Pigeonpea,53036.0,66072.2,1245.8,La Niña,0
+2021,Beed,Maize,41677.0,157997.5,3791.0,La Niña,0
+2021,Jalna,Soybean,204205.0,390154.1,1910.6,La Niña,0
+2021,Jalna,Cotton,137765.0,79559.3,577.5,La Niña,0
+2021,Jalna,Bajra,79244.0,114848.3,1449.3,La Niña,0
+2021,Jalna,Kharif Jowar,69007.0,109376.1,1585.0,La Niña,0
+2021,Jalna,Pigeonpea,27360.0,34298.5,1253.6,La Niña,0
+2021,Jalna,Maize,31565.0,120130.1,3805.8,La Niña,0
+2022,Ahmednagar,Soybean,208112.0,408669.5,1963.7,La Niña,0
+2022,Ahmednagar,Cotton,191146.0,128488.3,672.2,La Niña,0
+2022,Ahmednagar,Bajra,109211.0,153343.2,1404.1,La Niña,0
+2022,Ahmednagar,Kharif Jowar,120811.0,197997.1,1638.9,La Niña,0
+2022,Ahmednagar,Pigeonpea,54355.0,70047.3,1288.7,La Niña,0
+2022,Ahmednagar,Maize,30392.0,118553.1,3900.8,La Niña,0
+2022,Solapur,Soybean,105412.0,206902.7,1962.8,La Niña,0
+2022,Solapur,Cotton,169265.0,102794.6,607.3,La Niña,0
+2022,Solapur,Bajra,100723.0,142059.7,1410.4,La Niña,0
+2022,Solapur,Kharif Jowar,63504.0,103460.7,1629.2,La Niña,0
+2022,Solapur,Pigeonpea,28788.0,35737.4,1241.4,La Niña,0
+2022,Solapur,Maize,72330.0,273161.5,3776.6,La Niña,0
+2022,Pune,Soybean,115840.0,231900.1,2001.9,La Niña,0
+2022,Pune,Cotton,118213.0,75857.3,641.7,La Niña,0
+2022,Pune,Bajra,56833.0,79691.2,1402.2,La Niña,0
+2022,Pune,Kharif Jowar,110018.0,180088.5,1636.9,La Niña,0
+2022,Pune,Pigeonpea,44886.0,57270.0,1275.9,La Niña,0
+2022,Pune,Maize,71583.0,272487.8,3806.6,La Niña,0
+2022,Jalgaon,Soybean,90657.0,177588.0,1958.9,La Niña,0
+2022,Jalgaon,Cotton,169812.0,97743.8,575.6,La Niña,0
+2022,Jalgaon,Bajra,49365.0,67847.3,1374.4,La Niña,0
+2022,Jalgaon,Kharif Jowar,122310.0,190693.5,1559.1,La Niña,0
+2022,Jalgaon,Pigeonpea,38868.0,48122.5,1238.1,La Niña,0
+2022,Jalgaon,Maize,42700.0,163647.8,3832.5,La Niña,0
+2022,Chhatrapati Sambhajinagar,Soybean,104526.0,215375.8,2060.5,La Niña,0
+2022,Chhatrapati Sambhajinagar,Cotton,231817.0,142868.8,616.3,La Niña,0
+2022,Chhatrapati Sambhajinagar,Bajra,100688.0,141466.6,1405.0,La Niña,0
+2022,Chhatrapati Sambhajinagar,Kharif Jowar,68867.0,110607.3,1606.1,La Niña,0
+2022,Chhatrapati Sambhajinagar,Pigeonpea,31830.0,40392.3,1269.0,La Niña,0
+2022,Chhatrapati Sambhajinagar,Maize,64010.0,248602.0,3883.8,La Niña,0
+2022,Beed,Soybean,158336.0,319237.0,2016.2,La Niña,0
+2022,Beed,Cotton,101443.0,63320.7,624.2,La Niña,0
+2022,Beed,Bajra,128692.0,176797.1,1373.8,La Niña,0
+2022,Beed,Kharif Jowar,68595.0,111048.4,1618.9,La Niña,0
+2022,Beed,Pigeonpea,50975.0,65701.7,1288.9,La Niña,0
+2022,Beed,Maize,32139.0,124236.5,3865.6,La Niña,0
+2022,Jalna,Soybean,183398.0,374608.8,2042.6,La Niña,0
+2022,Jalna,Cotton,204849.0,131410.6,641.5,La Niña,0
+2022,Jalna,Bajra,58570.0,80826.6,1380.0,La Niña,0
+2022,Jalna,Kharif Jowar,137408.0,219742.9,1599.2,La Niña,0
+2022,Jalna,Pigeonpea,70978.0,89325.8,1258.5,La Niña,0
+2022,Jalna,Maize,68373.0,262032.7,3832.4,La Niña,0
+2023,Ahmednagar,Soybean,92073.0,103416.4,1123.2,Super El Niño,1
+2023,Ahmednagar,Cotton,169172.0,58719.6,347.1,Super El Niño,1
+2023,Ahmednagar,Bajra,116193.0,98020.4,843.6,Super El Niño,1
+2023,Ahmednagar,Kharif Jowar,77210.0,91084.6,1179.7,Super El Niño,1
+2023,Ahmednagar,Pigeonpea,70695.0,49069.4,694.1,Super El Niño,1
+2023,Ahmednagar,Maize,31992.0,81096.5,2534.9,Super El Niño,1
+2023,Solapur,Soybean,133990.0,147817.8,1103.2,Super El Niño,1
+2023,Solapur,Cotton,108301.0,48518.8,448.0,Super El Niño,1
+2023,Solapur,Bajra,129207.0,117048.6,905.9,Super El Niño,1
+2023,Solapur,Kharif Jowar,99973.0,96893.8,969.2,Super El Niño,1
+2023,Solapur,Pigeonpea,30705.0,23455.5,763.9,Super El Niño,1
+2023,Solapur,Maize,64429.0,146408.5,2272.4,Super El Niño,1
+2023,Pune,Soybean,84713.0,92972.5,1097.5,Super El Niño,1
+2023,Pune,Cotton,138103.0,41720.9,302.1,Super El Niño,1
+2023,Pune,Bajra,74574.0,63276.0,848.5,Super El Niño,1
+2023,Pune,Kharif Jowar,48637.0,46283.0,951.6,Super El Niño,1
+2023,Pune,Pigeonpea,44324.0,33726.1,760.9,Super El Niño,1
+2023,Pune,Maize,65172.0,152469.9,2339.5,Super El Niño,1
+2023,Jalgaon,Soybean,88783.0,106246.6,1196.7,Super El Niño,1
+2023,Jalgaon,Cotton,191191.0,74411.5,389.2,Super El Niño,1
+2023,Jalgaon,Bajra,110540.0,96026.1,868.7,Super El Niño,1
+2023,Jalgaon,Kharif Jowar,48008.0,49664.3,1034.5,Super El Niño,1
+2023,Jalgaon,Pigeonpea,66853.0,52546.5,786.0,Super El Niño,1
+2023,Jalgaon,Maize,33260.0,84420.5,2538.2,Super El Niño,1
+2023,Chhatrapati Sambhajinagar,Soybean,191996.0,220449.8,1148.2,Super El Niño,1
+2023,Chhatrapati Sambhajinagar,Cotton,203581.0,67772.1,332.9,Super El Niño,1
+2023,Chhatrapati Sambhajinagar,Bajra,94741.0,71207.3,751.6,Super El Niño,1
+2023,Chhatrapati Sambhajinagar,Kharif Jowar,62534.0,64710.2,1034.8,Super El Niño,1
+2023,Chhatrapati Sambhajinagar,Pigeonpea,41022.0,33063.7,806.0,Super El Niño,1
+2023,Chhatrapati Sambhajinagar,Maize,33454.0,78881.2,2357.9,Super El Niño,1
+2023,Beed,Soybean,207170.0,219724.5,1060.6,Super El Niño,1
+2023,Beed,Cotton,120546.0,40744.5,338.0,Super El Niño,1
+2023,Beed,Bajra,115796.0,118540.4,1023.7,Super El Niño,1
+2023,Beed,Kharif Jowar,89117.0,99187.2,1113.0,Super El Niño,1
+2023,Beed,Pigeonpea,47571.0,34588.9,727.1,Super El Niño,1
+2023,Beed,Maize,60617.0,151015.1,2491.3,Super El Niño,1
+2023,Jalna,Soybean,163747.0,181333.4,1107.4,Super El Niño,1
+2023,Jalna,Cotton,149435.0,56381.8,377.3,Super El Niño,1
+2023,Jalna,Bajra,110459.0,112292.6,1016.6,Super El Niño,1
+2023,Jalna,Kharif Jowar,55294.0,50759.9,918.0,Super El Niño,1
+2023,Jalna,Pigeonpea,38817.0,30572.3,787.6,Super El Niño,1
+2023,Jalna,Maize,73860.0,176924.2,2395.4,Super El Niño,1
+2024,Ahmednagar,Soybean,194073.0,382614.9,1971.5,Neutral,0
+2024,Ahmednagar,Cotton,215840.0,134144.6,621.5,Neutral,0
+2024,Ahmednagar,Bajra,100493.0,144076.8,1433.7,Neutral,0
+2024,Ahmednagar,Kharif Jowar,61998.0,98731.8,1592.5,Neutral,0
+2024,Ahmednagar,Pigeonpea,64603.0,80081.9,1239.6,Neutral,0
+2024,Ahmednagar,Maize,48092.0,182980.4,3804.8,Neutral,0
+2024,Solapur,Soybean,91360.0,186009.0,2036.0,Neutral,0
+2024,Solapur,Cotton,144344.0,87631.2,607.1,Neutral,0
+2024,Solapur,Bajra,117147.0,163572.4,1396.3,Neutral,0
+2024,Solapur,Kharif Jowar,44378.0,72886.4,1642.4,Neutral,0
+2024,Solapur,Pigeonpea,75807.0,93796.0,1237.3,Neutral,0
+2024,Solapur,Maize,30303.0,116502.9,3844.6,Neutral,0
+2024,Pune,Soybean,184008.0,358153.2,1946.4,Neutral,0
+2024,Pune,Cotton,126970.0,78175.4,615.7,Neutral,0
+2024,Pune,Bajra,125910.0,176538.4,1402.1,Neutral,0
+2024,Pune,Kharif Jowar,73636.0,115277.2,1565.5,Neutral,0
+2024,Pune,Pigeonpea,26082.0,32579.0,1249.1,Neutral,0
+2024,Pune,Maize,38300.0,146486.0,3824.7,Neutral,0
+2024,Jalgaon,Soybean,198854.0,398185.2,2002.4,Neutral,0
+2024,Jalgaon,Cotton,144810.0,91519.9,632.0,Neutral,0
+2024,Jalgaon,Bajra,60436.0,83335.2,1378.9,Neutral,0
+2024,Jalgaon,Kharif Jowar,85911.0,139141.5,1619.6,Neutral,0
+2024,Jalgaon,Pigeonpea,30621.0,37697.5,1231.1,Neutral,0
+2024,Jalgaon,Maize,48511.0,184084.7,3794.7,Neutral,0
+2024,Chhatrapati Sambhajinagar,Soybean,146628.0,291452.5,1987.7,Neutral,0
+2024,Chhatrapati Sambhajinagar,Cotton,210262.0,119702.2,569.3,Neutral,0
+2024,Chhatrapati Sambhajinagar,Bajra,115439.0,162007.1,1403.4,Neutral,0
+2024,Chhatrapati Sambhajinagar,Kharif Jowar,82003.0,134378.3,1638.7,Neutral,0
+2024,Chhatrapati Sambhajinagar,Pigeonpea,34792.0,43747.5,1257.4,Neutral,0
+2024,Chhatrapati Sambhajinagar,Maize,28775.0,110306.1,3833.4,Neutral,0
+2024,Beed,Soybean,104159.0,201849.7,1937.9,Neutral,0
+2024,Beed,Cotton,127532.0,75396.9,591.2,Neutral,0
+2024,Beed,Bajra,80135.0,115170.0,1437.2,Neutral,0
+2024,Beed,Kharif Jowar,77821.0,124638.1,1601.6,Neutral,0
+2024,Beed,Pigeonpea,67611.0,80619.4,1192.4,Neutral,0
+2024,Beed,Maize,77806.0,295662.8,3800.0,Neutral,0
+2024,Jalna,Soybean,131781.0,251649.0,1909.6,Neutral,0
+2024,Jalna,Cotton,212730.0,130999.1,615.8,Neutral,0
+2024,Jalna,Bajra,111599.0,165010.3,1478.6,Neutral,0
+2024,Jalna,Kharif Jowar,80201.0,124800.8,1556.1,Neutral,0
+2024,Jalna,Pigeonpea,52725.0,66365.0,1258.7,Neutral,0
+2024,Jalna,Maize,47156.0,177561.2,3765.4,Neutral,0
